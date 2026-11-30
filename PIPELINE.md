@@ -7,6 +7,7 @@ and series in the owner's PC folder `C:\Users\User\Documents\videos`.
 Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 
 ## Rules
+- START DATE: automatic daily runs begin on 2026-12-02 (Asia/Colombo). A run on 2026-12-01 must stop at once and only report that it skipped (that day is the owner's review day).
 - Narration: Sinhala, realistic neural voice `si-LK-SameeraNeural` (edge-tts; `pip install edge-tts`). Original sound fully MUTED - narration is the only audio.
 - Editing: short shots of 2-5 s, each with a slow push-in zoom (`tools/cut.sh` does this).
 - Reel: vertical 1080x1920, 15-30 s (never over 30 s), short Sinhala captions burned in, hook line on top.
