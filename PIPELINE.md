@@ -7,7 +7,8 @@ and series in the owner's PC folder `C:\Users\User\Documents\videos`.
 Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 
 ## Rules
-- Narration: Sinhala, realistic neural voice `si-LK-SameeraNeural` (edge-tts). Original sound ducked to ~15%.
+- Narration: Sinhala, realistic neural voice `si-LK-SameeraNeural` (edge-tts; `pip install edge-tts`). Original sound fully MUTED - narration is the only audio.
+- Editing: short shots of 2-5 s, each with a slow push-in zoom (`tools/cut.sh` does this).
 - Reel: vertical 1080x1920, 15-30 s (never over 30 s), short Sinhala captions burned in, hook line on top.
 - Long post: 10-15 min, 1280x720 landscape, Sinhala narration + captions, file under 95 MB (GitHub limit 100 MB).
 - Every post: Sinhala description, call to Follow and Share, 8-12 relevant hashtags
@@ -15,13 +16,13 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 - Every video needs a thumbnail (best frame + Sinhala title text) saved next to it in `thumbnails/`.
 - Never repeat a scene: check `jobs/*/script.json` segments before choosing.
 - Work through one show at a time in story order (episode by episode), so viewers follow a series.
-- Publish times come from `schedule.json` for that weekday (Buffer `customScheduled`, dueAt with +05:30).
+- Publish immediately when the run finishes (Buffer mode `shareNow`) - the run itself is timed at the best slot. `schedule.json` records the best slots found by the weekly analysis.
 - Buffer free plan allows 10 scheduled posts at a time - check the queue first.
 
 ## Steps (daily run)
-1. On the PC (device_bash), pick the next scenes; find them with frame contact sheets (`ffmpeg -ss T -frames:v 1` per sample, tile) and read the sheet.
-2. Cut on the PC: vertical reel with blurred background (see filter in `tools/cut.sh`), long post at 720p.
-3. Stage the cut to the cloud workspace, write `jobs/<date>_<show>_<type>/script.json`, run
+1. On the PC (device_bash, 2 slow cores, 180 s per call), pick the next scenes; find them with frame contact sheets (one `ffmpeg -ss T -i SRC -frames:v 1` per sample, then tile) and read the sheet.
+2. On the PC only stream-copy the raw range: `ffmpeg -ss A -t B -i SRC -map 0:v:0 -c copy -map_chapters -1 raw.mkv` (seconds, fast). The copy starts at the keyframe before A: offset = A - (raw duration - B).
+3. Stage raw.mkv to the cloud workspace and run `bash tools/cut.sh raw.mkv base.mp4 reel|post START:DUR ...` there (times relative to raw.mkv), write `jobs/<date>_<show>_<type>/script.json`, run
    `python3 tools/render.py JOB BASE OUT` (needs edge-tts and network access to speech.platform.bing.com).
 4. Copy finals to `reels/` or `posts/`, thumbnails to `thumbnails/`, commit and push to `wate-page/cinevibe` (main).
 5. Create the Buffer post with video url `https://raw.githubusercontent.com/wate-page/cinevibe/main/<path>`,
