@@ -1,0 +1,14 @@
+{
+  "timezone": "Asia/Colombo",
+  "note": "Best publishing slots per weekday. Seeded from typical Sri Lankan Facebook video peaks (lunch and 7-10 pm); rewritten every Monday by the weekly analysis run from real CineVibe results.",
+  "updated": "2026-12-01",
+  "slots": {
+    "mon": {"reel": "20:10", "post": "21:05"},
+    "tue": {"reel": "19:40", "post": "21:15"},
+    "wed": {"reel": "20:25", "post": "21:00"},
+    "thu": {"reel": "19:55", "post": "21:20"},
+    "fri": {"reel": "20:40", "post": "21:35"},
+    "sat": {"reel": "12:35", "post": "20:50"},
+    "sun": {"reel": "11:50", "post": "20:15"}
+  }
+}
