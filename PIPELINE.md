@@ -26,8 +26,8 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
    `python3 tools/render.py JOB BASE OUT` (needs edge-tts and network access to speech.platform.bing.com).
 4. Copy finals to `reels/` or `posts/`, thumbnails to `thumbnails/`, commit and push to `wate-page/cinevibe` (main).
 5. Create the Buffer post with video url `https://raw.githubusercontent.com/wate-page/cinevibe/main/<path>`,
-   facebook type `reel` or `post`, the description from script.json, scheduled at today's slot.
-6. Write the final mp4 back to `C:\Users\User\Documents\cinevibe` too. Set job status to `scheduled`.
+   facebook type `reel` or `post`, schedulingType automatic, mode `shareNow`, text = description from script.json.
+6. Write the final mp4 back to `C:\Users\User\Documents\cinevibe` too. Set job status to `published` with the Buffer post id. Also make a thumbnail (best frame + Sinhala title) and pass it as the video thumbnail where Buffer allows.
 
 ## Weekly analysis (Monday)
 Pull the last 7 days of CineVibe posts with metrics from Buffer (list_posts includeMetrics + get_aggregated_post_metrics),
