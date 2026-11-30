@@ -4,10 +4,9 @@
 Usage: render.py JOB_DIR BASE_VIDEO OUT_MP4 [--no-voice]
 
 JOB_DIR/script.json holds the narration lines, hook, voice and mix settings.
-BASE_VIDEO is the already-cut vertical 1080x1920 clip (original audio kept).
-Narration is generated per line with edge-tts (Microsoft neural voices), the
-original sound is ducked to `original_volume`, and short Sinhala captions are
-burned in (Noto Sans Sinhala, fonts/ folder).
+BASE_VIDEO is the already-cut vertical 1080x1920 clip (silent; zoomed short shots from cut.sh).
+Narration is generated per line with edge-tts (Microsoft neural Sinhala voice),
+the original sound is muted, and short Sinhala captions are burned in (Noto Sans Sinhala, fonts/ folder).
 """
 import json, os, subprocess, sys, asyncio, shutil
 
@@ -44,9 +43,9 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Hook,Noto Sans Sinhala,64,&H0000D7FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,8,60,60,330,1
-Style: Cap,Noto Sans Sinhala,58,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,520,1
-Style: Brand,Noto Sans Sinhala,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,3,0,8,40,40,1500,1
+Style: Hook,Noto Sans Sinhala,64,&H0000D7FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,8,60,60,250,1
+Style: Cap,Noto Sans Sinhala,58,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,560,1
+Style: Brand,Noto Sans Sinhala,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,3,0,8,40,40,150,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -86,20 +85,18 @@ def main():
             cues.append((t, t + d, l)); t += d + gap
     ass = os.path.join(work, "caps.ass"); ass_file(ass, cfg["hook"], cues, total)
     vf = f"ass={ass}:fontsdir={FONTS}"
-    vol = cfg.get("original_volume", 0.15)
     if no_voice:
-        sh("ffmpeg", "-v", "error", "-y", "-i", base, "-vf", vf, "-af", f"volume={vol}",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k",
-           "-movflags", "+faststart", out)
+        sh("ffmpeg", "-v", "error", "-y", "-i", base, "-vf", vf, "-an",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-movflags", "+faststart", out)
         return
     inputs, delays = [], []
     for i, (p, d, l) in enumerate(parts):
         inputs += ["-i", p]
         ms = int(cues[i][0] * 1000)
-        delays.append(f"[{i+1}:a]adelay={ms}|{ms},volume=1.6[n{i}]")
+        delays.append(f"[{i+1}:a]aresample=44100,adelay={ms}|{ms}[n{i}]")
+    # original sound is muted: the Sinhala narration is the only audio
     mix = ";".join(delays) + ";" + "".join(f"[n{i}]" for i in range(len(parts))) + \
-        f"amix=inputs={len(parts)}:normalize=0[nar];" + \
-        f"[0:a]volume={vol}[bg];[bg][nar]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]"
+        f"amix=inputs={len(parts)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,apad[a]"
     sh("ffmpeg", "-v", "error", "-y", "-i", base, *inputs, "-filter_complex",
        f"[0:v]{vf}[v];{mix}", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
        "-crf", "21", "-c:a", "aac", "-b:a", "160k", "-t", str(total), "-movflags", "+faststart", out)
