@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-01_chernobyl_e01_firefighters_reel",
+  "type": "reel",
+  "status": "test_awaiting_voice",
+  "show": "Chernobyl S01E01",
+  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E01 - 1.23.45 (1080p BluRay x265 Silence).mkv",
+  "segments": [
+    [
+      2034.57,
+      3.5
+    ],
+    [
+      2046.57,
+      3
+    ],
+    [
+      2054.57,
+      3
+    ],
+    [
+      2067.57,
+      3.5
+    ],
+    [
+      2079.57,
+      3
+    ],
+    [
+      2091.57,
+      3.5
+    ],
+    [
+      2098.57,
+      3
+    ],
+    [
+      2110.57,
+      3
+    ],
+    [
+      2122.17,
+      3.4
+    ]
+  ],
+  "tts": "aistudio",
+  "voice": "Kore",
+  "model": "gemini-2.5-flash-preview-tts",
+  "hook": "ගින්න නිවන්න ගිය අයට වුණ දේ",
+  "description": "චර්නොබිල් පිපිරීමෙන් පස්සේ ගින්න නිවන්න ගිය ගිනි නිවන භටයන්ට ඇත්තටම වුණේ මොකක්ද? 😱🔥\nඔවුන් අතින් ඇල්ලුවේ ප්‍රතික්‍රියාකාරකයේ ග්‍රැෆයිට්...\n\nකතාවේ ඉතිරි කොටස් දිගටම එනවා - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #reels #fbreels",
+  "shots_raw": "r_2035.mkv (stream copy from 2034.57 s)",
+  "parts": [
+    {
+      "wav": "voice/p0.wav",
+      "lines": [
+        "පිපිරීමෙන් විනාඩි කිහිපයකට පස්සේ, ගිනි නිවන භටයෝ එනවා.",
+        "ඔවුන් හිතුවේ මේක සාමාන්‍ය ගින්නක් කියලා.",
+        "ඒත් වතුර ගහන හැම පාරම, ගින්න තවත් දැවෙනවා.",
+        "බිම පුරා විසිරිලා තියෙන්නේ කළු පාට ගල් කෑලි.",
+        "ඒවා ප්‍රතික්‍රියාකාරකයේ ඇතුළේ තිබුණ ග්‍රැෆයිට්.",
+        "ඔවුන් ඒවා අතින් අල්ලනවා. කිසිම ආරක්ෂාවක් නෑ.",
+        "සතියක් යන්න කලින් ඔවුන්ගෙන් බොහෝ දෙනෙක් මැරුණා.",
+        "ඉතිරි කතාවට CineVibe Follow කරන්න, Share කරන්න!"
+      ]
+    }
+  ],
+  "voice_note": "AI Studio Kore, silence-trimmed, atempo 1.10 to fit 30 s"
+}

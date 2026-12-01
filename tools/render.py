@@ -34,18 +34,44 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def ass_file(path, hook, cues, total):
-    head = """[Script Info]
+def chunks(text, n):
+    """split a caption into short pieces (<= n chars) at spaces/commas"""
+    words, out, cur = text.split(), [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > n:
+            out.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur: out.append(cur)
+    return out
+
+
+def ass_file(path, hook, cues, total, landscape=False):
+    if landscape:
+        res = "PlayResX: 1280\nPlayResY: 720"
+        styles = """Style: Hook,Noto Sans Sinhala,34,&H0000D7FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,3,1,7,30,30,22,1
+Style: Cap,Noto Sans Sinhala,40,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+Style: Brand,Noto Sans Sinhala,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,2,0,9,30,30,22,1"""
+    else:
+        res = "PlayResX: 1080\nPlayResY: 1920"
+        styles = """Style: Hook,Noto Sans Sinhala,64,&H0000D7FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,8,60,60,250,1
+Style: Cap,Noto Sans Sinhala,58,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,560,1
+Style: Brand,Noto Sans Sinhala,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,3,0,8,40,40,150,1"""
+    n = 42 if landscape else 26
+    short = []
+    for s, e, t in cues:  # short captions: split long lines, time by character share
+        cs = chunks(t, n); L = sum(len(c) for c in cs); a = s
+        for c in cs:
+            b = a + (e - s) * len(c) / L; short.append((a, b - 0.03, c)); a = b
+    cues = short
+    head = f"""[Script Info]
 ScriptType: v4.00+
-PlayResX: 1080
-PlayResY: 1920
+{res}
 WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Hook,Noto Sans Sinhala,64,&H0000D7FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,8,60,60,250,1
-Style: Cap,Noto Sans Sinhala,58,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,2,70,70,560,1
-Style: Brand,Noto Sans Sinhala,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,3,0,8,40,40,150,1
+{styles}
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -112,7 +138,10 @@ def main():
         t = lead
         for p, d, l in parts:
             cues.append((t, t + d, l)); t += d + gap
-    ass = os.path.join(work, "caps.ass"); ass_file(ass, cfg["hook"], cues, total)
+    ass = os.path.join(work, "caps.ass")
+    wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                         "-of", "csv=p=0", base], capture_output=True, text=True).stdout.strip().split(",")
+    ass_file(ass, cfg["hook"], cues, total, landscape=int(wh[0]) > int(wh[1]))
     vf = f"ass={ass}:fontsdir={FONTS}"
     if no_voice:
         sh("ffmpeg", "-v", "error", "-y", "-i", base, "-vf", vf, "-an",
