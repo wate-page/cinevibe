@@ -6,7 +6,7 @@ Usage: render_post.py JOB_DIR CLIPS_DIR OUT_MP4 [--no-voice]
 JOB_DIR/script.json has "sections": [{"clips": ["000.mp4", ...], "lines": [...]}, ...]
 (clips = silent zoomed shots from tools/cut.sh in CLIPS_DIR, story order).
 Voice: JOB_DIR/voice/s{i}.wav per section (Google AI Studio, voice Kore).
-Each section is slowed/sped (0.8x-1.3x) so its pictures last as long as its narration,
+Each section is slowed (up to 1.3x) or trimmed so its pictures last as long as its narration,
 which keeps the narration on the matching scenes. Captions are timed per section.
 Original sound is muted; narration is the only audio.
 """
@@ -43,9 +43,12 @@ def main():
                "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                "silenceremove=start_periods=1:start_threshold=-45dB,areverse,aresample=44100", "-ac", "1", a)
             ad = dur(a)
-            factor = min(1.3, max(0.8, (ad + lead + tail) / vd))
+            factor = min(1.3, max(1.0, (ad + lead + tail) / vd))
+        need = ad + lead + tail if not no_voice else vd
         sv = os.path.join(work, f"sv{i}.mp4")
+        # longer narration: slow the shots (max 1.3x); shorter: drop the end of the section
         sh("ffmpeg", "-v", "error", "-y", "-i", v, "-vf", f"setpts={factor:.4f}*PTS,fps=25", "-an",
+           "-t", f"{min(need, vd * factor):.3f}",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", sv)
         sd = dur(sv)
         n = sum(len(l) for l in sec["lines"]); s = t + lead
