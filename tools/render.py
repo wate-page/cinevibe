@@ -5,7 +5,7 @@ Usage: render.py JOB_DIR BASE_VIDEO OUT_MP4 [--no-voice]
 
 JOB_DIR/script.json holds the narration lines, hook, voice and mix settings.
 BASE_VIDEO is the already-cut vertical 1080x1920 clip (silent; zoomed short shots from cut.sh).
-Narration is generated per line with edge-tts (Microsoft neural Sinhala voice),
+Narration: Google AI Studio WAVs (tts=aistudio, voice Kore) or per line with edge-tts,
 the original sound is muted, and short Sinhala captions are burned in (Noto Sans Sinhala, fonts/ folder).
 """
 import json, os, subprocess, sys, asyncio, shutil
@@ -64,11 +64,40 @@ def main():
     cfg = json.load(open(os.path.join(job, "script.json"), encoding="utf-8"))
     work = os.path.join(job, "_tmp"); os.makedirs(work, exist_ok=True)
     total = dur(base)
-    lines = cfg["lines"]; gap = 0.25; lead = 0.4
+    lines = cfg.get("lines") or [l for p in cfg.get("parts", []) for l in p["lines"]]; gap = 0.25; lead = 0.4
     cues, parts = [], []
     if no_voice:
         step = (total - lead) / len(lines)
         cues = [(lead + i * step, lead + (i + 1) * step - 0.1, l) for i, l in enumerate(lines)]
+    elif cfg.get("tts") == "aistudio":
+        # Narration made in Google AI Studio (gemini-2.5-flash-preview-tts, voice cfg["voice"], e.g. Kore)
+        # and downloaded as WAV. Either one file per line (JOB/voice/l{i}.wav) or
+        # cfg["parts"] = [{"wav": "voice/p0.wav", "lines": [...]}, ...]; captions inside a part are
+        # timed by character share of the part's length.
+        t = lead
+        if cfg.get("parts"):
+            for part in cfg["parts"]:
+                p = os.path.join(job, part["wav"])
+                tp = os.path.join(work, os.path.basename(p) + ".trim.wav")
+                sh("ffmpeg", "-v", "error", "-y", "-i", p, "-af",
+                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse", tp)
+                d = dur(tp); n = sum(len(l) for l in part["lines"]); s = t
+                for l in part["lines"]:
+                    e = s + d * len(l) / n; cues.append((s, e - 0.05, l)); s = e
+                parts.append((tp, d, None)); t += d + gap
+        else:
+            for i, l in enumerate(lines):
+                p = os.path.join(job, "voice", f"l{i}.wav"); d = dur(p)
+                parts.append((p, d, l)); cues.append((t, t + d, l)); t += d + gap
+        if t - gap > total - 0.3:
+            sys.exit(f"narration {t - gap:.1f}s is longer than video {total:.1f}s - shorten lines or add shots")
+        if cfg.get("parts"):
+            # one audio input per part: delay by its start time
+            starts, t = [], lead
+            for _, d, _ in parts:
+                starts.append(t); t += d + gap
+            cues_audio = starts
     else:
         rate = cfg.get("rate", "+0%")
         for attempt in range(4):
@@ -92,7 +121,7 @@ def main():
     inputs, delays = [], []
     for i, (p, d, l) in enumerate(parts):
         inputs += ["-i", p]
-        ms = int(cues[i][0] * 1000)
+        ms = int((cues_audio[i] if cfg.get("parts") else cues[i][0]) * 1000)
         delays.append(f"[{i+1}:a]aresample=44100,adelay={ms}|{ms}[n{i}]")
     # original sound is muted: the Sinhala narration is the only audio
     mix = ";".join(delays) + ";" + "".join(f"[n{i}]" for i in range(len(parts))) + \
