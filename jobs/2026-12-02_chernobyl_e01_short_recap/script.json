@@ -1,7 +1,7 @@
 {
  "id": "2026-12-02_chernobyl_e01_short_recap",
  "type": "post",
- "status": "ready_not_scheduled",
+ "status": "scheduled",
  "show": "Chernobyl S01E01",
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E01 - 1.23.45 (1080p BluRay x265 Silence).mkv",
  "tts": "aistudio",
@@ -155,5 +155,7 @@
  "final": "posts/2026-12-02_chernobyl_e01_short_recap.mp4",
  "thumbnail": "thumbnails/2026-12-02_chernobyl_e01_short_recap.jpg",
  "duration_s": 256.1,
- "size_mb": 34.1
+ "size_mb": 34.1,
+ "buffer_post_id": "6b0f1b897b49d47061885110",
+ "scheduled_for": "2026-12-02T21:00:00+05:30"
 }
