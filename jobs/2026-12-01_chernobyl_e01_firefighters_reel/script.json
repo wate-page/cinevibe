@@ -1,7 +1,7 @@
 {
   "id": "2026-12-01_chernobyl_e01_firefighters_reel",
   "type": "reel",
-  "status": "test_awaiting_voice",
+  "status": "scheduled",
   "show": "Chernobyl S01E01",
   "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E01 - 1.23.45 (1080p BluRay x265 Silence).mkv",
   "segments": [
@@ -63,5 +63,10 @@
       ]
     }
   ],
-  "voice_note": "AI Studio Kore, silence-trimmed, atempo 1.10 to fit 30 s"
+  "voice_note": "AI Studio Kore, silence-trimmed, atempo 1.10 to fit 30 s",
+  "buffer_post_id": "6b0f1755b1ec587c367da40e",
+  "scheduled_for": "2026-12-02T20:25:00+05:30",
+  "final": "reels/2026-12-01_chernobyl_e01_firefighters_reel.mp4",
+  "thumbnail": "thumbnails/2026-12-01_chernobyl_e01_firefighters_reel.jpg",
+  "duration_s": 28.6
 }
