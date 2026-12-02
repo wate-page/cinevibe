@@ -8,7 +8,7 @@
  "voice": "si-LK-SameeraNeural",
  "rate": "+0%",
  "voice_files": "voice/s{i}.wav, one per section (all lines of the section in one TTS call), then tools/render_post.py JOB CLIPS OUT",
- "clips_dir": "C:\\Users\\User\\Documents\\cinevibe\\_work\\e02_clips (cut by tools/cut.sh post, 4 s each, 1280x720)",
+ "clips_dir": "Rebuild the 163 clips (000-162.mp4): stage C:\\Users\\User\\Documents\\cinevibe\\_work\\e02raw\\r_*.mkv (raw stream copies, already on the PC), then run cut_commands.txt with RAW=staged raw folder, CLIPS=output folder",
  "hook": "චර්නොබිල් - 2 කොටස",
  "segments": [
   [
