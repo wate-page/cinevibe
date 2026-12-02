@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-02_chernobyl_e02_divers_reel",
+ "type": "reel",
+ "status": "awaiting_voice",
+ "show": "Chernobyl S01E02",
+ "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E02 - Please Remain Calm (1080p BluRay x265 Silence).mkv",
+ "segments": [
+  [
+   3552,
+   3.5
+  ],
+  [
+   3564,
+   3
+  ],
+  [
+   3586,
+   3
+  ],
+  [
+   3612,
+   3
+  ],
+  [
+   3620,
+   3
+  ],
+  [
+   3638,
+   3.5
+  ],
+  [
+   3648,
+   3
+  ],
+  [
+   3684,
+   3
+  ],
+  [
+   3716,
+   3.5
+  ]
+ ],
+ "shots_raw": "r_03536.mkv (stream copy from 3530.64 s; shot = raw offset 5.357 + (t-3536)); base brightened eq=gamma=1.35",
+ "tts": "edge",
+ "voice": "si-LK-SameeraNeural",
+ "rate": "+0%",
+ "hook": "මරණයට බැහැපු තුන්දෙනා",
+ "lines": [
+  "චර්නොබිල් ප්‍රතික්‍රියාකාරකය යට, වතුර පිරුණු අඳුරු බිම් මහලක් තියෙනවා.",
+  "ඒ වතුර අයින් කළේ නැත්නම්, දැවැන්ත දෙවෙනි පිපිරීමක් වෙනවා.",
+  "වතුර අරින වෑල්ව් තියෙන්නේ ඒ විකිරණ වතුරේ ඇතුළේ.",
+  "ඒකට යන්න ඉදිරිපත් වුණේ සේවකයෝ තුන්දෙනයි.",
+  "අඳුරේ, විකිරණ වතුර මැද්දෙන් ඔවුන් ඉස්සරහට යනවා.",
+  "එතකොටම, ඔවුන්ගේ ලාම්පු නිවෙන්න පටන් ගන්නවා...",
+  "ඉතිරි කතාවට CineVibe Follow කරන්න, Share කරන්න!"
+ ],
+ "description": "චර්නොබිල් බලාගාරය යට විකිරණ වතුරට බැහැපු සේවකයෝ තුන්දෙනා 😱☢️\nඅඳුරේ ලාම්පු නිවෙන්න පටන් ගත්තම ඔවුන්ට මොකද වුණේ?\n\nකතාවේ ඉතිරි කොටස් දිගටම එනවා - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #reels #fbreels",
+ "note": "Prepared 2026-12-02 by the scheduled run; not published because edge-tts could not be installed (no network). Render: python3 tools/render.py JOB reels/base/2026-12-02_chernobyl_e02_divers_reel_base.mp4 OUT"
+}
