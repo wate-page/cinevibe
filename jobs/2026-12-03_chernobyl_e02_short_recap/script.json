@@ -1,7 +1,7 @@
 {
  "id": "2026-12-03_chernobyl_e02_short_recap",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Chernobyl S01E02",
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E02 - Please Remain Calm (1080p BluRay x265 Silence).mkv",
  "tts": "aistudio",
@@ -175,5 +175,11 @@
    ]
   }
  ],
- "description": "චර්නොබිල් - 2 කොටස ☢️ ඇත්ත හංගන්න හදපු බලධාරීන්, ප්‍රිප්‍යාත් නගරය හිස් කරපු හැටි, සහ යුරෝපයම බේරගන්න මරණයට බැහැපු සේවකයෝ තුන්දෙනා.\nසම්පූර්ණ කතාව සිංහලෙන්.\n\nඊළඟ කොටස ඉක්මනින් - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #TVSeries #SinhalaRecap"
+ "description": "චර්නොබිල් - 2 කොටස ☢️ ඇත්ත හංගන්න හදපු බලධාරීන්, ප්‍රිප්‍යාත් නගරය හිස් කරපු හැටි, සහ යුරෝපයම බේරගන්න මරණයට බැහැපු සේවකයෝ තුන්දෙනා.\nසම්පූර්ණ කතාව සිංහලෙන්.\n\nඊළඟ කොටස ඉක්මනින් - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #TVSeries #SinhalaRecap",
+ "final": "posts/2026-12-03_chernobyl_e02_short_recap.mp4",
+ "thumbnail": "thumbnails/2026-12-03_chernobyl_e02_short_recap.jpg",
+ "duration_s": 258.9,
+ "size_mb": 34.1,
+ "buffer_post_id": "6b1199e30d0c71d806738cc7",
+ "scheduled_for": "2026-12-03T22:40:00+05:30"
 }

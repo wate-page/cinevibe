@@ -1,7 +1,7 @@
 {
  "id": "2026-12-02_chernobyl_e02_divers_reel",
  "type": "reel",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Chernobyl S01E02",
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E02 - Please Remain Calm (1080p BluRay x265 Silence).mkv",
  "segments": [
@@ -72,5 +72,10 @@
     "ඉතිරි කතාවට CineVibe Follow කරන්න, Share කරන්න!"
    ]
   }
- ]
+ ],
+ "final": "reels/2026-12-02_chernobyl_e02_divers_reel.mp4",
+ "thumbnail": "thumbnails/2026-12-02_chernobyl_e02_divers_reel.jpg",
+ "duration_s": 28.2,
+ "buffer_post_id": "6b1199de3492fe7ac0c4f967",
+ "scheduled_for": "2026-12-03T22:35:00+05:30"
 }

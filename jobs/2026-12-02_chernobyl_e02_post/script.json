@@ -1,7 +1,7 @@
 {
  "id": "2026-12-02_chernobyl_e02_post",
  "type": "post",
- "status": "awaiting_voice",
+ "status": "done",
  "show": "Chernobyl S01E02",
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E02 - Please Remain Calm (1080p BluRay x265 Silence).mkv",
  "tts": "edge",
@@ -1038,5 +1038,5 @@
   }
  ],
  "description": "චර්නොබිල් - 2 කොටස ☢️ ඇත්ත හංගන්න හදපු බලධාරීන්, ප්‍රිප්‍යාත් නගරය හිස් කරපු හැටි, සහ යුරෝපයම බේරගන්න මරණයට බැහැපු සේවකයෝ තුන්දෙනා.\nසම්පූර්ණ කතාව සිංහලෙන්.\n\nඊළඟ කොටස ඉක්මනින් - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #TVSeries #SinhalaRecap",
- "note": "Prepared 2026-12-02 by the scheduled run; not published because edge-tts could not be installed (no network for pip / speech.platform.bing.com). Caption-only preview: previews/2026-12-02_chernobyl_e02_post_captions_preview.mp4"
+ "note": "Cut down to jobs/2026-12-03_chernobyl_e02_short_recap (sections 2,8,13,15,16,17); remaining sections unused"
 }
