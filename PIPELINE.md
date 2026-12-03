@@ -7,33 +7,48 @@ and series in the owner's PC folder `C:\Users\User\Documents\videos`.
 Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 
 ## Rules
-- START DATE: automatic daily runs begin on 2026-12-02 (Asia/Colombo). A run on 2026-12-01 must stop at once and only report that it skipped (that day is the owner's review day).
-- Narration: Sinhala, Google AI Studio TTS, voice **Kore** (same voice as E Positive), model `gemini-2.5-flash-preview-tts`,
-  generated in the Claude app's built-in browser at https://aistudio.google.com/u/1/generate-speech?model=gemini-2.5-flash-preview-tts
-  (account /u/1; the thilan87189 account returns 403 / needs a paid key). Download the WAVs into the job's `voice/` folder:
-  reel = one WAV per line `voice/l{i}.wav`; long post = a few WAVs per story section listed in script.json `parts`
-  (`{"wav": "voice/p0.wav", "lines": [...]}`). Set `"tts": "aistudio", "voice": "Kore"` in script.json.
-  edge-tts `si-LK-SameeraNeural` is only the fallback. Original sound fully MUTED - narration is the only audio.
-- Editing: short shots of 2-5 s, each with a slow push-in zoom (`tools/cut.sh` does this).
-- Reel: vertical 1080x1920, 15-30 s (never over 30 s), short Sinhala captions burned in, hook line on top.
-- Long post: 10-15 min, 1280x720 landscape, Sinhala narration + captions, file under 95 MB (GitHub limit 100 MB).
-- Every post: Sinhala description, call to Follow and Share, 8-12 relevant hashtags
-  (#CineVibe #SinhalaMovieExplain #MovieRecapSinhala + show-specific + #SriLanka #fbreels for reels).
-- Every video needs a thumbnail (best frame + Sinhala title text) saved next to it in `thumbnails/`.
+- DAILY (owner, 3 Dec 2026): every MORNING make that day's ONE REEL + ONE SHORT RECAP (max 5 min) from the next part of the current show, and SCHEDULE both in Buffer for that day's Sri Lankan peak times from `schedule.json` (mode `customScheduled`, never `shareNow`).
+- Narration: Sinhala, Google AI Studio TTS, voice **Kore** (same voice as E Positive; owner approved), model `gemini-2.5-flash-preview-tts`,
+  in the Claude app's built-in browser (mcp__remote-devices__Claude_Browser__*) at
+  https://aistudio.google.com/u/1/generate-speech?model=gemini-2.5-flash-preview-tts (account /u/1 - the default account returns 403 / needs a paid key).
+  Scene box: "A Sri Lankan storyteller narrating a dramatic, suspenseful movie recap in natural spoken Sinhala, clear and steady pace."
+  One request per reel (all lines) and one per recap section; `tools/aistudio_helper.js` runs + downloads (wait >=60 s between same-length texts so sizes differ in minute names). Kore speaks ~11-12 Sinhala chars/s.
+  WAVs download to C:\Users\User\Downloads as "Generated Audio <Month> <D>, <YYYY> - <h>_<mm><AM|PM>.wav" (same minute -> " (1)", " (2)").
+  Match each WAV to its text by size: bytes = 44 + 48000 x duration (24 kHz mono 16-bit; the page's audio.duration).
+  Original sound fully MUTED - narration is the only audio. Never publish a video without a voice.
+- Editing: short shots of 2-5 s, each with a slow push-in zoom (`tools/cut.sh`).
+- Reel: vertical 1080x1920, 20-30 s (never over 30 s), short Sinhala captions, hook line on top (no emoji in hook/captions - the font has none).
+- Short recap: 1280x720, 3:30-5:00 (never over 5:00), ~8-12 sections of 15-40 s narration each in story order, captions, under 95 MB.
+- Every post: Sinhala description (2-4 short lines), Follow + Share line, 8-12 hashtags
+  (#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka + show tags; reels add #reels #fbreels).
+- Every video needs a thumbnail (`tools/thumb.sh`: best frame + big Sinhala title) in `thumbnails/`.
 - Never repeat a scene: check `jobs/*/script.json` segments before choosing.
-- Work through one show at a time in story order (episode by episode), so viewers follow a series.
-- Publish immediately when the run finishes (Buffer mode `shareNow`) - the run itself is timed at the best slot. `schedule.json` records the best slots found by the weekly analysis.
+- One episode per day, shows in order: Chernobyl S01 (E01..E05), Hijack S01, The Day of the Jackal S01, MobLand S01, The Spy S01, Goat (2026).
+  A job with status `awaiting_voice` is finished first (voice + render; a long recap is cut down to <=5 min by keeping the strongest sections).
 - Buffer free plan allows 10 scheduled posts at a time - check the queue first.
+- Finished files go to `C:\Users\User\Documents\cinevibe\finished` (owner's folder for finals).
+
+## PC speed notes (2 slow cores, 180 s per device_bash call)
+- Contact sheets: keyframe-only seeks run in parallel, ~5 s/frame with 10-12 at once:
+  `ffmpeg -v error -skip_frame nokey -ss T -i SRC -frames:v 1 -vf scale=320:-2 f/T.jpg &` ... `wait`. Tar the frames into $HOME/mnt/cinevibe/_work, stage, tile in the cloud.
+- Raw ranges: `ffmpeg -ss A -t 22 -i SRC -map 0:v:0 -c copy -map_chapters -1 $HOME/w/raw/r_A.mkv` (fast, local), then
+  `dd bs=16M` into `$HOME/mnt/cinevibe/_work/` (only ~0.45 MB/s, ~0.7 MB per raw second -> keep the day's total raw under ~350 s).
+  Reuse file names (`_work/r_00.mkv` ... `r_19.mkv`, overwrite) - deleting there is not allowed. Then stage.
+  Copy starts at the keyframe before A: offset = A - (raw duration - requested length).
 
 ## Steps (daily run)
-1. On the PC (device_bash, 2 slow cores, 180 s per call), pick the next scenes; find them with frame contact sheets (one `ffmpeg -ss T -i SRC -frames:v 1` per sample, then tile) and read the sheet.
-2. On the PC only stream-copy the raw range: `ffmpeg -ss A -t B -i SRC -map 0:v:0 -c copy -map_chapters -1 raw.mkv` (seconds, fast). The copy starts at the keyframe before A: offset = A - (raw duration - B).
-3. Stage raw.mkv to the cloud workspace and run `bash tools/cut.sh raw.mkv base.mp4 reel|post START:DUR ...` there (times relative to raw.mkv), write `jobs/<date>_<show>_<type>/script.json`, run
-   `python3 tools/render.py JOB BASE OUT` (uses the AI Studio WAVs in JOB/voice; edge-tts only as fallback).
-4. Copy finals to `reels/` or `posts/`, thumbnails to `thumbnails/`, commit and push to `wate-page/cinevibe` (main).
-5. Create the Buffer post with video url `https://raw.githubusercontent.com/wate-page/cinevibe/main/<path>`,
-   facebook type `reel` or `post`, schedulingType automatic, mode `shareNow`, text = description from script.json.
-6. Write the final mp4 back to `C:\Users\User\Documents\cinevibe` too. Set job status to `published` with the Buffer post id. Also make a thumbnail (best frame + Sinhala title) and pass it as the video thumbnail where Buffer allows.
+1. Pick the next episode/scenes (or the awaiting_voice job); contact sheets; copy + stage raw ranges.
+2. Cloud: `bash tools/cut.sh RAW OUT reel|post START:DUR ...` (times relative to the raw file).
+3. Write the Sinhala script matching what is on screen (check every section's frames).
+4. Voice in AI Studio (Kore), download, stage from Downloads, copy to JOB/voice/ (reel: `voice/p0.wav` with `parts`; recap: `voice/s{i}.wav`).
+   Reel: trim silences and `atempo` (<=1.15) so voice + 0.9 s fits the video (<=30 s).
+5. Render: reel `python3 tools/render.py JOB BASE OUT`; recap `python3 tools/render_post.py JOB CLIPS_DIR OUT`
+   (sections trimmed/slowed to their narration, captions synced per section).
+6. Check 5+ frames with Read and volumedetect; fix problems. Thumbnails with tools/thumb.sh.
+7. Copy finals to `reels/` / `posts/`, push to `wate-page/cinevibe` main; Buffer `create_post` customScheduled at today's
+   schedule.json slots (if a slot has passed, 30 min from now), facebook type `reel` / `post`, video url
+   `https://raw.githubusercontent.com/wate-page/cinevibe/main/<path>` with thumbnailOffset; text = description.
+8. Copy finals + thumbnails to `C:\Users\User\Documents\cinevibe\finished`; set job status `scheduled` + buffer id + time; push.
 
 ## Weekly analysis (Monday)
 Pull the last 7 days of CineVibe posts with metrics from Buffer (list_posts includeMetrics + get_aggregated_post_metrics),
