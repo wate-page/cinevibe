@@ -26,6 +26,13 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 - Never repeat a scene: check `jobs/*/script.json` segments before choosing.
 - One episode per day, shows in order: Chernobyl S01 (E01..E05), Hijack S01, The Day of the Jackal S01, MobLand S01, The Spy S01, Goat (2026).
   A job with status `awaiting_voice` is finished first (voice + render; a long recap is cut down to <=5 min by keeping the strongest sections).
+- YOUTUBE (owner, 4 Dec 2026): CineVibe is connected to the Sonap app. Every reel is ALSO published as a YouTube Short and every short recap as a YouTube video
+  on the Sonap CineVibe channel `5e1a4dfe-6398-4cf7-aa0c-4d2837a47797` ONLY (never the other Sonap channels: Honey Bunny Kidz, Mimzi, Doodligo, E Positive, Political Exposed, කලටි පොල්).
+  `mcp__Sonap__schedule_post` with channel_ids=[that id], channel_id=that id, github_path=`reels/<file>.mp4` / `posts/<file>.mp4` (the channel's media store is this repo,
+  so any size works; media_url is limited to 25 MB), scheduled_at = the same schedule.json slot as Facebook converted to UTC (Colombo - 5:30; if passed, 30 min from now).
+  Title (<=100 chars, Sinhala + English): Short `<Sinhala hook> | Chernobyl EP3 Sinhala #Shorts`; video `<Show> EP<n> සිංහලෙන් | <Sinhala hook> | Sinhala Movie Recap`.
+  Body = the Sinhala description (Follow/Subscribe + Share line, hashtags; Shorts add #Shorts, no #reels/#fbreels). tags = 8-12 plain keywords (Chernobyl, Sinhala movie explain, movie recap Sinhala, ...).
+  Record `sonap_post_id` + `youtube_scheduled_for` in the job's script.json. If Sonap errors, still keep the Buffer post and report the Sonap error.
 - Buffer free plan allows 10 scheduled posts at a time - check the queue first.
 - Finished files go to `C:\Users\User\Documents\cinevibe\finished` (owner's folder for finals).
 
@@ -49,7 +56,8 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 7. Copy finals to `reels/` / `posts/`, push to `wate-page/cinevibe` main; Buffer `create_post` customScheduled at today's
    schedule.json slots (if a slot has passed, 30 min from now), facebook type `reel` / `post`, video url
    `https://raw.githubusercontent.com/wate-page/cinevibe/main/<path>` with thumbnailOffset; text = description.
-8. Copy finals + thumbnails to `C:\Users\User\Documents\cinevibe\finished`; set job status `scheduled` + buffer id + time; push.
+7b. YouTube via Sonap (see YOUTUBE rule): Short = the reel, video = the short recap, same slots.
+8. Copy finals + thumbnails to `C:\Users\User\Documents\cinevibe\finished`; set job status `scheduled` + buffer id + sonap id + times; push.
 
 ## Weekly analysis (Monday)
 Pull the last 7 days of CineVibe posts with metrics from Buffer (list_posts includeMetrics + get_aggregated_post_metrics),
