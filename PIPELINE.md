@@ -31,7 +31,8 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
   `mcp__Sonap__schedule_post` with channel_ids=[that id], channel_id=that id, github_path=`reels/<file>.mp4` / `posts/<file>.mp4` (the channel's media store is this repo,
   so any size works; media_url is limited to 25 MB), scheduled_at = the same schedule.json slot as Facebook converted to UTC (Colombo - 5:30; if passed, 30 min from now).
   Title (<=100 chars, Sinhala + English): Short `<Sinhala hook> | Chernobyl EP3 Sinhala #Shorts`; video `<Show> EP<n> සිංහලෙන් | <Sinhala hook> | Sinhala Movie Recap`.
-  Body = the Sinhala description (Follow/Subscribe + Share line, hashtags; Shorts add #Shorts, no #reels/#fbreels). tags = 8-12 plain keywords (Chernobyl, Sinhala movie explain, movie recap Sinhala, ...).
+  Body = the Sinhala description (Follow/Subscribe + Share line, hashtags; Shorts add #Shorts, no #reels/#fbreels). tags = 8-12 SINGLE-WORD tags (Sonap splits multi-word tags into separate hashtags and appends them to the body), e.g. Chernobyl, Sinhala, MovieRecap, CineVibe, HBO.
+  Sonap: import_media(channel_id, github_path) first, then schedule_post/publish_content with media_ids.
   Record `sonap_post_id` + `youtube_scheduled_for` in the job's script.json. If Sonap errors, still keep the Buffer post and report the Sonap error.
 - Buffer free plan allows 10 scheduled posts at a time - check the queue first.
 - Finished files go to `C:\Users\User\Documents\cinevibe\finished` (owner's folder for finals).

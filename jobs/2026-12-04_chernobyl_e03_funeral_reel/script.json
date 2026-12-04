@@ -1,7 +1,7 @@
 {
  "id": "2026-12-04_chernobyl_e03_funeral_reel",
  "type": "reel",
- "status": "awaiting_voice",
+ "status": "published",
  "show": "Chernobyl S01E03",
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E03 - Open Wide, O Earth (1080p BluRay x265 Silence).mkv",
  "segments": [
@@ -71,5 +71,11 @@
   }
  ],
  "description": "චර්නොබිල් විකිරණයෙන් මැරුණ ගිනි නිවන භටයන්ව ගෙදර යවන්නවත් බැරි වුණා 😢☢️\nසින්ක් පෙට්ටි, ක්‍රේන්, කොන්ක්‍රීට්... ඇත්තටම වුණ භයානකම අවමංගල්‍යය.\n\nකතාවේ ඉතිරි කොටස් දිගටම එනවා - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #reels #fbreels",
- "note": "Prepared 2026-12-04; not published: AI Studio voice was generated (Kore) but WAVs could not be saved because the Claude app Browser pane stayed hidden all day. To finish: regenerate voice from lines/sections, rebuild shots with tools/cut.sh from C:\\Users\\User\\Documents\\cinevibe\\_work\\e03raw\\r_<A>_<L>.mkv (segments = episode times; raw starts at the keyframe before A), render, schedule."
+ "note": "Published immediately on owner request (4 Dec evening): Facebook reel via Buffer shareNow + YouTube Short via Sonap.",
+ "final": "reels/2026-12-04_chernobyl_e03_funeral_reel.mp4",
+ "thumbnail": "thumbnails/2026-12-04_chernobyl_e03_funeral_reel.jpg",
+ "duration_s": 28.8,
+ "buffer_post_id": "6b12ebd61417299ecc08649e",
+ "sonap_post_id": "a4c30d6b-1b70-4166-9eb1-67da82849edb",
+ "published_at": "2026-12-04T22:05:41+05:30"
 }
