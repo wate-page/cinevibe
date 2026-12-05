@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-05_chernobyl_e04_biorobots_reel",
+ "type": "reel",
+ "status": "rendering",
+ "show": "Chernobyl S01E04",
+ "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E04 - The Happiness of All Mankind (1080p BluRay x265 Silence).mkv",
+ "segments": [
+  [
+   2888,
+   3.2
+  ],
+  [
+   2900,
+   3.2
+  ],
+  [
+   2940,
+   3.2
+  ],
+  [
+   2988,
+   3.2
+  ],
+  [
+   3028,
+   3.2
+  ],
+  [
+   3050,
+   3.2
+  ],
+  [
+   3078,
+   3.2
+  ],
+  [
+   3118,
+   3.2
+  ],
+  [
+   3148,
+   3.2
+  ]
+ ],
+ "shots_raw": "_work/e04shots.tar (r_<A>_<L>.mkv stream copies per shot; shot starts at offset dur-L+1)",
+ "tts": "aistudio",
+ "voice": "Kore",
+ "model": "gemini-2.5-flash-preview-tts",
+ "hook": "තත්පර 90ක මරණ රාජකාරිය",
+ "lines": [
+  "චර්නොබිල් වහලය පුරා මාරාන්තික ග්‍රැෆයිට් කෑලි.",
+  "රොබෝලා පවා එතන කැඩිලා යනවා.",
+  "ඉතින් යවන්නේ මිනිස්සුන්ව - ජීව රොබෝලා.",
+  "එක් කෙනෙක්ට තියෙන්නේ තත්පර අනූවයි.",
+  "දුවගෙන ගිහින්, කෑල්ලක් විසි කරලා, ආපහු දුවනවා.",
+  "ඒ තත්පර අනූව, ඔවුන්ගේ ජීවිතේම වෙනස් කරනවා.",
+  "ඉතිරි කතාවට CineVibe Follow කරන්න, Share කරන්න!"
+ ],
+ "parts": [
+  {
+   "wav": "voice/p0.wav",
+   "lines": [
+    "චර්නොබිල් වහලය පුරා මාරාන්තික ග්‍රැෆයිට් කෑලි.",
+    "රොබෝලා පවා එතන කැඩිලා යනවා.",
+    "ඉතින් යවන්නේ මිනිස්සුන්ව - ජීව රොබෝලා.",
+    "එක් කෙනෙක්ට තියෙන්නේ තත්පර අනූවයි.",
+    "දුවගෙන ගිහින්, කෑල්ලක් විසි කරලා, ආපහු දුවනවා.",
+    "ඒ තත්පර අනූව, ඔවුන්ගේ ජීවිතේම වෙනස් කරනවා.",
+    "ඉතිරි කතාවට CineVibe Follow කරන්න, Share කරන්න!"
+   ]
+  }
+ ],
+ "description": "චර්නොබිල් වහලය පිරිසිදු කරන්න රොබෝලාටත් බැරි වුණා ☢️\nඉතින් යැව්වේ මිනිස්සුන්ව - 'ජීව රොබෝලා'. එක් කෙනෙක්ට තත්පර 90යි.\n\nකතාවේ ඉතිරි කොටස් දිගටම එනවා - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #reels #fbreels"
+}
