@@ -1,7 +1,7 @@
 {
  "id": "2026-12-05_chernobyl_e04_biorobots_reel",
  "type": "reel",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Chernobyl S01E04",
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E04 - The Happiness of All Mankind (1080p BluRay x265 Silence).mkv",
  "segments": [
@@ -70,5 +70,15 @@
    ]
   }
  ],
- "description": "චර්නොබිල් වහලය පිරිසිදු කරන්න රොබෝලාටත් බැරි වුණා ☢️\nඉතින් යැව්වේ මිනිස්සුන්ව - 'ජීව රොබෝලා'. එක් කෙනෙක්ට තත්පර 90යි.\n\nකතාවේ ඉතිරි කොටස් දිගටම එනවා - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #reels #fbreels"
+ "description": "චර්නොබිල් වහලය පිරිසිදු කරන්න රොබෝලාටත් බැරි වුණා ☢️\nඉතින් යැව්වේ මිනිස්සුන්ව - 'ජීව රොබෝලා'. එක් කෙනෙක්ට තත්පර 90යි.\n\nකතාවේ ඉතිරි කොටස් දිගටම එනවා - CineVibe Follow කරන්න 🎬\nයාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #reels #fbreels",
+ "final": "reels/2026-12-05_chernobyl_e04_biorobots_reel.mp4",
+ "thumbnail": "thumbnails/2026-12-05_chernobyl_e04_biorobots_reel.jpg",
+ "duration_s": 24.5,
+ "size_mb": 12.9,
+ "buffer_post_id": "6b13948ceaa13026b63c3125",
+ "scheduled_for": "2026-12-05T12:35:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "Sonap import_media failed 5 Dec 10:06: 'GitHub Bad credentials: the token Sonap is using is invalid or expired' (github_path) / Bad Request (media_url). Owner must reconnect GitHub in Sonap, then schedule YouTube manually.",
+ "voice_note": "Kore WAVs captured in-page and transferred as Opus (64 kbps) via javascript_tool because the Browser pane was hidden and downloads did not land; reel base trimmed to 24.5 s."
 }
