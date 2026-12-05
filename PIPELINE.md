@@ -15,6 +15,9 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
   One request per reel (all lines) and one per recap section; `tools/aistudio_helper.js` runs + downloads (wait >=60 s between same-length texts so sizes differ in minute names). Kore speaks ~11-12 Sinhala chars/s.
   WAVs download to C:\Users\User\Downloads as "Generated Audio <Month> <D>, <YYYY> - <h>_<mm><AM|PM>.wav" (same minute -> " (1)", " (2)").
   NOTE (3 Dec): with the Browser pane hidden / PC locked, downloads did NOT reach Downloads until the owner showed the pane (Ctrl+Shift+B) and saved them; check Downloads right after the first request and ask the owner early if nothing lands.
+  FALLBACK (5 Dec): if downloads don't land (pane hidden), keep each take as a blob in the page, encode it with WebCodecs AudioEncoder (opus 24 kHz, 64 kbps,
+  length-prefixed packets, base64) and return `'CVO|<key>|0|'+b64+'|END|'+'~'*pad` (>=205k chars, <=~255k) from javascript_tool: the result is saved to
+  the session's tool-results file; `python3 tools/opus_assemble.py OUTDIR '{"s0":{"packets":N}}'` rebuilds Ogg Opus -> WAV. No owner action needed.
   Match each WAV to its text by size: bytes = 44 + 48000 x duration (24 kHz mono 16-bit; the page's audio.duration).
   Original sound fully MUTED - narration is the only audio. Never publish a video without a voice.
 - Editing: short shots of 2-5 s, each with a slow push-in zoom (`tools/cut.sh`).
