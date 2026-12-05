@@ -7,7 +7,10 @@ and series in the owner's PC folder `C:\Users\User\Documents\videos`.
 Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 
 ## Rules
-- DAILY (owner, 3 Dec 2026): every MORNING make that day's ONE REEL + ONE SHORT RECAP (max 5 min) from the next part of the current show, and SCHEDULE both in Buffer for that day's Sri Lankan peak times from `schedule.json` (mode `customScheduled`, never `shareNow`).
+- DAILY (owner, 5 Dec 2026, replaces the one-short-recap rule from 6 Dec): every MORNING make ONE REEL + TWO EPISODE PARTS (Part 1 + Part 2, each 5-10 min)
+  that together tell the FULL episode in story order (a detailed Sinhala narrated recap of the whole episode, not just the highlights), and SCHEDULE all three in Buffer
+  (+ Sonap) at that day's `schedule.json` slots: `reel`, `part1`, `part2` (mode `customScheduled`, never `shareNow`). Never upload the episode itself or long
+  stretches of it unchanged: every part is short zoomed shots + Sinhala narration + captions, original sound muted.
 - Narration: Sinhala, Google AI Studio TTS, voice **Kore** (same voice as E Positive; owner approved), model `gemini-2.5-flash-preview-tts`,
   in the Claude app's built-in browser (mcp__remote-devices__Claude_Browser__*) at
   https://aistudio.google.com/u/1/generate-speech?model=gemini-2.5-flash-preview-tts (account /u/1 - the default account returns 403 / needs a paid key).
@@ -22,18 +25,23 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
   Original sound fully MUTED - narration is the only audio. Never publish a video without a voice.
 - Editing: short shots of 2-5 s, each with a slow push-in zoom (`tools/cut.sh`).
 - Reel: vertical 1080x1920, 20-30 s (never over 30 s), short Sinhala captions, hook line on top (no emoji in hook/captions - the font has none).
-- Short recap: 1280x720, 3:30-5:00 (never over 5:00), ~8-12 sections of 15-40 s narration each in story order, captions, under 95 MB.
+- Episode part: 1280x720, 5:00-10:00 (never under 5:00 or over 10:00), ~14-24 sections of 15-40 s narration in story order, captions, under 95 MB.
+  Part 1 = the first half of the episode, Part 2 = the second half (split at a cliffhanger). Hook/title "<Show> <n> කොටස - 1 කොටස" / "... - 2 කොටස".
+  Part 1 ends with "2 කොටස අද රෑ 10.30ට" + Follow + Share; Part 2 ends with Follow + Share and a tease of the next episode.
+  A long episode (over ~70 min) or a feature film may take 2 days (Part 1+2 today, Part 3+4 tomorrow); never leave a part under 5 min.
+  Job ids: <date>_<show>_eNN_part1 / _part2 (type "post"); render with tools/render_post.py. Shots may be 4-6 s to keep the PC copy within ~25 min.
+- (old) Short recap jobs (<= 5 min) are only for awaiting_voice jobs made before 6 Dec.
 - Every post: Sinhala description (2-4 short lines), Follow + Share line, 8-12 hashtags
   (#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka + show tags; reels add #reels #fbreels).
 - Every video needs a thumbnail (`tools/thumb.sh`: best frame + big Sinhala title) in `thumbnails/`.
 - Never repeat a scene: check `jobs/*/script.json` segments before choosing.
-- One episode per day, shows in order: Chernobyl S01 (E01..E05), Hijack S01, The Day of the Jackal S01, MobLand S01, The Spy S01, Goat (2026).
+- One episode per day (two parts), shows in order: Chernobyl S01 (E01..E05), Hijack S01, The Day of the Jackal S01, MobLand S01, The Spy S01, Goat (2026).
   A job with status `awaiting_voice` is finished first (voice + render; a long recap is cut down to <=5 min by keeping the strongest sections).
-- YOUTUBE (owner, 4 Dec 2026): CineVibe is connected to the Sonap app. Every reel is ALSO published as a YouTube Short and every short recap as a YouTube video
+- YOUTUBE (owner, 4 Dec 2026): CineVibe is connected to the Sonap app. Every reel is ALSO published as a YouTube Short and every episode part (and old short recap) as a YouTube video
   on the Sonap CineVibe channel `5e1a4dfe-6398-4cf7-aa0c-4d2837a47797` ONLY (never the other Sonap channels: Honey Bunny Kidz, Mimzi, Doodligo, E Positive, Political Exposed, කලටි පොල්).
   `mcp__Sonap__schedule_post` with channel_ids=[that id], channel_id=that id, github_path=`reels/<file>.mp4` / `posts/<file>.mp4` (the channel's media store is this repo,
   so any size works; media_url is limited to 25 MB), scheduled_at = the same schedule.json slot as Facebook converted to UTC (Colombo - 5:30; if passed, 30 min from now).
-  Title (<=100 chars, Sinhala + English): Short `<Sinhala hook> | Chernobyl EP3 Sinhala #Shorts`; video `<Show> EP<n> සිංහලෙන් | <Sinhala hook> | Sinhala Movie Recap`.
+  Title (<=100 chars, Sinhala + English): Short `<Sinhala hook> | Chernobyl EP3 Sinhala #Shorts`; part `<Show> EP<n> Part <k> සිංහලෙන් | <Sinhala hook> | Sinhala Movie Recap`.
   Body = the Sinhala description (Follow/Subscribe + Share line, hashtags; Shorts add #Shorts, no #reels/#fbreels). tags = 8-12 SINGLE-WORD tags (Sonap splits multi-word tags into separate hashtags and appends them to the body), e.g. Chernobyl, Sinhala, MovieRecap, CineVibe, HBO.
   Sonap: import_media(channel_id, github_path) first, then schedule_post/publish_content with media_ids.
   Record `sonap_post_id` + `youtube_scheduled_for` in the job's script.json. If Sonap errors, still keep the Buffer post and report the Sonap error.
@@ -58,9 +66,9 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
    (sections trimmed/slowed to their narration, captions synced per section).
 6. Check 5+ frames with Read and volumedetect; fix problems. Thumbnails with tools/thumb.sh.
 7. Copy finals to `reels/` / `posts/`, push to `wate-page/cinevibe` main; Buffer `create_post` customScheduled at today's
-   schedule.json slots (if a slot has passed, 30 min from now), facebook type `reel` / `post`, video url
+   schedule.json slots `reel` / `part1` / `part2` (if a slot has passed, 30 min from now; keep Part 2 at least 90 min after Part 1), facebook type `reel` / `post` / `post`, video url
    `https://raw.githubusercontent.com/wate-page/cinevibe/main/<path>` with thumbnailOffset; text = description.
-7b. YouTube via Sonap (see YOUTUBE rule): Short = the reel, video = the short recap, same slots.
+7b. YouTube via Sonap (see YOUTUBE rule): Short = the reel, videos = Part 1 + Part 2, same slots.
 8. Copy finals + thumbnails to `C:\Users\User\Documents\cinevibe\finished`; set job status `scheduled` + buffer id + sonap id + times; push.
 
 ## Weekly analysis (Monday)

@@ -1,14 +1,42 @@
 {
   "timezone": "Asia/Colombo",
-  "note": "Best publishing slots per weekday. Seeded from typical Sri Lankan Facebook video peaks (lunch and 7-10 pm); rewritten every Monday by the weekly analysis run from real CineVibe results.",
-  "updated": "2026-12-01",
+  "note": "Slots per weekday (Asia/Colombo). From 6 Dec 2026: reel at lunch + episode Part 1 / Part 2 in the evening peak. First week's results: the 22:35 reel reached ~2,000 people vs ~300 for 20:30-21:00 posts, so Part 2 goes late. Rewritten every Monday by the weekly analysis from real CineVibe results.",
+  "updated": "2026-12-05",
   "slots": {
-    "mon": {"reel": "20:10", "post": "21:05"},
-    "tue": {"reel": "19:40", "post": "21:15"},
-    "wed": {"reel": "20:25", "post": "21:00"},
-    "thu": {"reel": "19:55", "post": "21:20"},
-    "fri": {"reel": "20:40", "post": "21:35"},
-    "sat": {"reel": "12:35", "post": "20:50"},
-    "sun": {"reel": "11:50", "post": "20:15"}
+    "mon": {
+      "reel": "12:35",
+      "part1": "20:30",
+      "part2": "22:30"
+    },
+    "tue": {
+      "reel": "12:35",
+      "part1": "20:30",
+      "part2": "22:30"
+    },
+    "wed": {
+      "reel": "12:35",
+      "part1": "20:30",
+      "part2": "22:30"
+    },
+    "thu": {
+      "reel": "12:35",
+      "part1": "20:30",
+      "part2": "22:30"
+    },
+    "fri": {
+      "reel": "12:35",
+      "part1": "20:30",
+      "part2": "22:30"
+    },
+    "sat": {
+      "reel": "12:35",
+      "part1": "20:30",
+      "part2": "22:30"
+    },
+    "sun": {
+      "reel": "12:35",
+      "part1": "20:30",
+      "part2": "22:30"
+    }
   }
 }
