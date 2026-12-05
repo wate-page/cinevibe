@@ -79,6 +79,6 @@
  "scheduled_for": "2026-12-05T12:35:00+05:30",
  "sonap_post_id": null,
  "youtube_scheduled_for": null,
- "sonap_error": "Sonap import_media failed 5 Dec 10:06: 'GitHub Bad credentials: the token Sonap is using is invalid or expired' (github_path) / Bad Request (media_url). Owner must reconnect GitHub in Sonap, then schedule YouTube manually.",
+ "sonap_error": "Not sent to YouTube: owner dropped reels/Shorts on 5 Dec (after Sonap was reconnected).",
  "voice_note": "Kore WAVs captured in-page and transferred as Opus (64 kbps) via javascript_tool because the Browser pane was hidden and downloads did not land; reel base trimmed to 24.5 s."
 }

@@ -7,10 +7,10 @@ and series in the owner's PC folder `C:\Users\User\Documents\videos`.
 Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 
 ## Rules
-- DAILY (owner, 5 Dec 2026, replaces the one-short-recap rule from 6 Dec): every MORNING make ONE REEL + TWO EPISODE PARTS (Part 1 + Part 2, each 5-10 min)
-  that together tell the FULL episode in story order (a detailed Sinhala narrated recap of the whole episode, not just the highlights), and SCHEDULE all three in Buffer
-  (+ Sonap) at that day's `schedule.json` slots: `reel`, `part1`, `part2` (mode `customScheduled`, never `shareNow`). Never upload the episode itself or long
-  stretches of it unchanged: every part is short zoomed shots + Sinhala narration + captions, original sound muted.
+- DAILY (owner, 5 Dec 2026, from 6 Dec): NO REEL any more. Every MORNING make TWO EPISODE PARTS (Part 1 + Part 2, each 5-10 min) from ONE episode
+  and SCHEDULE both in Buffer + Sonap at that day's `schedule.json` slots `part1` / `part2` (mode `customScheduled`, never `shareNow`).
+  Each part is a Sinhala narrated RECAP: short zoomed shots picked from the episode + Sinhala narration + captions, original sound muted.
+  Skip the less important scenes (side talk, slow stretches, repeats) so the two parts follow the main story in order. Never upload the episode or long unchanged stretches.
 - Narration: Sinhala, Google AI Studio TTS, voice **Kore** (same voice as E Positive; owner approved), model `gemini-2.5-flash-preview-tts`,
   in the Claude app's built-in browser (mcp__remote-devices__Claude_Browser__*) at
   https://aistudio.google.com/u/1/generate-speech?model=gemini-2.5-flash-preview-tts (account /u/1 - the default account returns 403 / needs a paid key).
@@ -24,7 +24,7 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
   Match each WAV to its text by size: bytes = 44 + 48000 x duration (24 kHz mono 16-bit; the page's audio.duration).
   Original sound fully MUTED - narration is the only audio. Never publish a video without a voice.
 - Editing: short shots of 2-5 s, each with a slow push-in zoom (`tools/cut.sh`).
-- Reel: vertical 1080x1920, 20-30 s (never over 30 s), short Sinhala captions, hook line on top (no emoji in hook/captions - the font has none).
+- (old, not made from 6 Dec) Reel: vertical 1080x1920, 20-30 s (never over 30 s), short Sinhala captions, hook line on top (no emoji in hook/captions - the font has none).
 - Episode part: 1280x720, 5:00-10:00 (never under 5:00 or over 10:00), ~14-24 sections of 15-40 s narration in story order, captions, under 95 MB.
   Part 1 = the first half of the episode, Part 2 = the second half (split at a cliffhanger). Hook/title "<Show> <n> කොටස - 1 කොටස" / "... - 2 කොටස".
   Part 1 ends with "2 කොටස අද රෑ 10.30ට" + Follow + Share; Part 2 ends with Follow + Share and a tease of the next episode.

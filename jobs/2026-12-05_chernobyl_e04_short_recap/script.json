@@ -499,8 +499,7 @@
  "size_mb": 34.6,
  "buffer_post_id": "6b139493791eaf0af24fba38",
  "scheduled_for": "2026-12-05T20:50:00+05:30",
- "sonap_post_id": null,
- "youtube_scheduled_for": null,
- "sonap_error": "Sonap import_media failed 5 Dec 10:06: 'GitHub Bad credentials: the token Sonap is using is invalid or expired' (github_path) / Bad Request (media_url). Owner must reconnect GitHub in Sonap, then schedule YouTube manually.",
+ "sonap_post_id": "60c8e87a-6269-499c-9984-3297e2589869",
+ "youtube_scheduled_for": "2026-12-05T20:50:00+05:30",
  "voice_note": "Kore WAVs captured in-page and transferred as Opus (64 kbps) via javascript_tool (Browser pane hidden)."
 }
