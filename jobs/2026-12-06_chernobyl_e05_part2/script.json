@@ -1,7 +1,7 @@
 {
  "id": "2026-12-06_chernobyl_e05_part2",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Chernobyl S01E05",
  "part": 2,
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E05 - Vichnaya Pamyat (1080p BluRay x265 Silence).mkv",
@@ -578,5 +578,16 @@
     "CineVibe Follow කරන්න, යාළුවන්ටත් Share කරන්න!"
    ]
   }
- ]
+ ],
+ "buffer_post_id": "6b14d3a01c202fc1dc4ba1a3",
+ "scheduled_for": "2026-12-06T22:30:00+05:30",
+ "duration": 324.4,
+ "covers": "recess; Shcherbina and Legasov on the bench (caterpillar); rods withdrawn to reach 200 MW; test starts 1:23; positive void effect; AZ-5 question; AZ-5 pressed, graphite tips, explosion; Legasov exposes the cover-up; KGB room with Charkov; ending + tease of Hijack",
+ "post": "posts/2026-12-06_chernobyl_e05_part2.mp4",
+ "thumbnail": "thumbnails/2026-12-06_chernobyl_e05_part2.jpg",
+ "thumbnail_offset_ms": 200000,
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "GitHub Bad credentials: Sonap's GitHub token is invalid/expired (import_media + schedule_post failed 6 Dec); needs reconnect in Sonap, then schedule or upload manually",
+ "skipped": "E05 side scenes skipped: shop/pool chatter details, changing room, goldfish/ashtray inserts, Shcherbina-Legasov hotel talk, archival epilogue + credits"
 }

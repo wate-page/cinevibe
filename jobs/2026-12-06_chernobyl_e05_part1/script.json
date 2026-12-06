@@ -1,7 +1,7 @@
 {
  "id": "2026-12-06_chernobyl_e05_part1",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Chernobyl S01E05",
  "part": 1,
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E05 - Vichnaya Pamyat (1080p BluRay x265 Silence).mkv",
@@ -618,5 +618,16 @@
     "2 කොටස අද රෑ 10.30ට. CineVibe Follow කරන්න, යාළුවන්ටත් Share කරන්න!"
    ]
   }
- ]
+ ],
+ "buffer_post_id": "6b14d39f917a597feb82bcd0",
+ "scheduled_for": "2026-12-06T20:30:00+05:30",
+ "duration": 336.4,
+ "covers": "Pripyat 12h before; Bryukhanov/Fomin/Dyatlov office; Charkov briefs Legasov in car; Khomyuk visits Legasov; drive through the zone; trial opens; Shcherbina explains the test; Khomyuk's timeline; night shift arrives; Dyatlov pressure; Legasov's red/blue cards; power drops to 30 MW, Dyatlov forces rods out (cliffhanger)",
+ "post": "posts/2026-12-06_chernobyl_e05_part1.mp4",
+ "thumbnail": "thumbnails/2026-12-06_chernobyl_e05_part1.jpg",
+ "thumbnail_offset_ms": 200000,
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "GitHub Bad credentials: Sonap's GitHub token is invalid/expired (import_media + schedule_post failed 6 Dec); needs reconnect in Sonap, then schedule or upload manually",
+ "skipped": "E05 side scenes skipped: shop/pool chatter details, changing room, goldfish/ashtray inserts, Shcherbina-Legasov hotel talk, archival epilogue + credits"
 }
