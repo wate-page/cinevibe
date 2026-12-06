@@ -1,8 +1,8 @@
 import json, glob, re, base64, struct, sys, os, subprocess
-TR = '/root/.claude/projects/-home-claude-cinevibe/e4ec65af-18af-556f-b26a-d893f40d4ce0/tool-results/'
+TR_GLOB = os.environ.get('CV_TR', '/root/.claude/projects/*/*/tool-results/')
 OUT = sys.argv[1]
 chunks = {}
-for f in glob.glob(TR + 'mcp-remote-devices-Claude_Browser__javascript_tool-*.txt'):
+for f in glob.glob(TR_GLOB + 'mcp-remote-devices-Claude_Browser__javascript_tool-*.txt'):
     try: data = json.load(open(f))
     except Exception: continue
     for item in data:
@@ -40,7 +40,9 @@ def page(packets, granule, serial, seq, htype):
     c = crc(hdr + body)
     hdr = hdr[:22] + struct.pack('<I', c) + hdr[26:]
     return hdr + body
+only = set(os.environ.get('CV_KEYS','').split(',')) - {''}
 for k, parts in chunks.items():
+    if only and k not in only: continue
     want = meta.get(k)
     n = max(parts) + 1
     if any(i not in parts for i in range(n)): print(k, 'missing chunks', sorted(parts)); continue
