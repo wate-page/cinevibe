@@ -589,5 +589,5 @@
  "sonap_post_id": null,
  "youtube_scheduled_for": null,
  "sonap_error": "GitHub Bad credentials: Sonap's GitHub token is invalid/expired (import_media + schedule_post failed 6 Dec); needs reconnect in Sonap, then schedule or upload manually",
- "skipped": "E05 side scenes skipped: shop/pool chatter details, changing room, goldfish/ashtray inserts, Shcherbina-Legasov hotel talk, archival epilogue + credits"
+ "skipped": "E05 minor stretches skipped: Pripyat shop scene, locker-room scene, ashtray/goldfish inserts, repeated courtroom reaction shots and slow testimony stretches, archival epilogue and credits"
 }
