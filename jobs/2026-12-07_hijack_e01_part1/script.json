@@ -1,7 +1,7 @@
 {
  "id": "2026-12-07_hijack_e01_part1",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E01",
  "part": 1,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E01.1080p.WEBRip.x265[eztv.re].mp4",
@@ -804,5 +804,17 @@
     "2 කොටස අද රෑ 10.30ට. පේජ් එක ෆලෝ කරලා, යාළුවන්ටත් ෂෙයාර් කරන්න."
    ]
   }
- ]
+ ],
+ "post": "posts/2026-12-07_hijack_e01_part1.mp4",
+ "thumbnail": "thumbnails/2026-12-07_hijack_e01_part1.jpg",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "youtube_upload_copy": "posts/yt/2026-12-07_hijack_e01_part1_yt.mp4",
+ "sonap_error": "GitHub Bad credentials (Sonap token invalid/expired) on import_media github_path; media_url import of the 21 MB copy also returned Bad Request (7 Dec). Reconnect GitHub in Sonap, then schedule or upload manually.",
+ "buffer_post_id": "6b1626ad1a952c2c38463425",
+ "scheduled_for": "2026-12-07T20:30:00+05:30",
+ "duration": 317.04,
+ "thumbnail_offset_ms": 300000,
+ "covers": "Sam at Dubai airport; cockpit (Robin, Anna, ATC birthday); boarding, Sam talks his way through closed gate; locker row; business class, Hugo; takeoff + map; Naomi finds a bullet; 'Marcus' (Terry) reports to the bearded leader instead, plan brought forward 5 min; Terry lies to the girls, Mona doubts; hijackers fetch hidden gear; Sam's washbag pretext; hijack begins (cliffhanger)",
+ "skipped": "safety-demo talk, Zahra/Daniel bedroom scene, couple's business-seat chatter, family bickering about headphones, Gala's airport call (moved to Part 2), repeated crew small talk"
 }
