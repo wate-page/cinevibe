@@ -2,7 +2,7 @@
  "id": "2026-12-08_chernobyl_e01_dub_part1",
  "type": "post",
  "style": "sinhala_dub",
- "status": "rendered",
+ "status": "scheduled",
  "show": "Chernobyl S01E01",
  "part": 1,
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E01 - 1.23.45 (1080p BluRay x265 Silence).mkv",
@@ -24,7 +24,7 @@
  "thumbnail": "thumbnails/2026-12-08_chernobyl_e01_dub_part1.jpg",
  "thumbnail_offset_ms": 150000,
  "duration": 400.36,
- "description": "චර්නොබිල් 1 කොටස - සිංහල හඬින් 🎬☢️ පළමු වරට CineVibe එකෙන් සිංහල හඬකැවීමක්!\n1986 අප්‍රේල් 26 පාන්දර 1.23 - ප්‍රතික්‍රියාකාරකය පුපුරනවා, ඩියට්ලොව් ඇත්ත පිළිගන්නේ නෑ. \"හොඳත් නෑ, නරකත් නෑ.\"\n2 කොටස අද හවස 5.30ට.\n\nCineVibe Follow කරන්න 🎬 යාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaDubbed #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #SinhalaHandin",
+ "description": "චර්නොබිල් 1 කොටස - සිංහල හඬින් 🎬☢️ CineVibe එකෙන් පළමු සිංහල හඬකැවීම!\n1986 අප්‍රේල් 26 පාන්දර 1.23 - ප්‍රතික්‍රියාකාරකය පුපුරනවා, ඩියට්ලොව් ඇත්ත පිළිගන්නේ නෑ. \"හොඳත් නෑ, නරකත් නෑ.\"\n2 කොටස ඉක්මනින්.\n\nCineVibe Follow කරන්න 🎬 යාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaDubbed #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #SinhalaHandin",
  "segments_used": [
   [
    192,
@@ -77,5 +77,10 @@
  ],
  "covers": "Legasov's 1988 tapes (what is the cost of lies); control room right after the explosion (Dyatlov: it's the tank); Vasily and Lyudmilla at home; '3.6 roentgen, not great, not terrible'; firefighters arrive, Misha picks up graphite; Perevozchenko looked into the core; Dyatlov orders the day shift and threatens Akimov",
  "skipped": "Legasov's suicide and the explosion seen from Lyudmilla's window (owner review clip 449-494 s), Khodemchuk search, burned-hand shots, fire-station phone calls, hospital",
- "notes": "Misha's 'do you taste metal?' line dropped (AI Studio Fenrir take truncated)."
+ "notes": "Misha's 'do you taste metal?' line dropped (AI Studio Fenrir take truncated).",
+ "buffer_post_id": "6b169d08bb167d85468b9e42",
+ "scheduled_for": "2026-12-08T12:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "GitHub Bad credentials (Sonap token invalid/expired) on import_media, 7 Dec 18:20. Reconnect GitHub in Sonap, then schedule/upload manually."
 }
