@@ -71,6 +71,27 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 7b. YouTube via Sonap (see YOUTUBE rule): Short = the reel, videos = Part 1 + Part 2, same slots.
 8. Copy finals + thumbnails to `C:\Users\User\Documents\cinevibe\finished`; set job status `scheduled` + buffer id + sonap id + times; push.
 
+## CHERNOBYL SINHALA DUB (owner, 7 Dec 2026)
+- Extra daily series at the `schedule.json` slots `dub1` 12:30 and `dub2` 17:30 (Hijack etc. keep `part1`/`part2` 20:30/22:30).
+  One Chernobyl episode per day, E01 (8 Dec) .. E05, two parts of 5-10 min each.
+- Style = Sinhala DUB of the dialogue, not a narrator recap: key scenes play at their own pace (gentle 1.07x zoom, letterbox,
+  original sound MUTED) and the characters' lines are spoken in Sinhala, with Sinhala captions; short narrator links (Kore) open, join and close the parts.
+  Skip minor scenes. Never upload long stretches without the Sinhala voice; no graphic gore; avoid E01 449-494 s (owner's review clip).
+- Dialogue source: the episode's English SDH subtitle stream (PGS image subs): on the PC `ffmpeg -map 0:3 -c copy eNN_sdh.sup` (stream copy, ~90 s),
+  stage it, then `python3 tools/pgs_ocr.py eNN_sdh.sup OUTDIR` (tesseract) -> subs.json with start/end/text.
+- Plan file (see jobs/2026-12-08_chernobyl_e01_dub_part1/plan.py): P1/P2 lists of segments.
+  narr: dict(id, type='narr', file='r_A_L', a, b, text) ; dub: dict(id, type='dub', file, a, b, lines=[(sub_start, voice, sinhala_text), ...]).
+  Short, natural spoken Sinhala, about as long as the English line. Voices (AI Studio): K=Kore (narrator + women), C=Charon (Legasov/Akimov/good guys),
+  A=Algenib (Dyatlov), O=Orus (Bryukhanov, Shcherbina, officials), F=Fenrir (Fomin, Misha, Stolyarchuk, other men). Keep a voice per character across parts.
+- Raw: one stream copy per segment range on the PC (`ffmpeg -nostdin -ss A -t L -c copy`, then dd into _work/eNNdub/), stage in groups under 500 MB.
+- Voice: ONE take per segment per voice (that voice's lines joined with blank lines; dub scene prompt asks for a one-second pause between lines).
+  In AI Studio: open the "Speaker 1 - <voice>" dropdown + pick the voice by JS (cvVoice), set the textarea by JS (cvRunText), loop all takes in the page,
+  encode with WebCodecs opus 32 kbps and pull them with cvNext() (CVN|key|nchunks|packets|i|b64|END| pieces) -> `python3 tools/opus_collect.py TOOL_RESULTS_DIR VOICE_DIR`.
+  AI Studio sometimes says "Audio generation stopped unexpectedly": retry; if a take keeps failing, generate it line by line.
+- Render: `python3 tools/render_dub.py plan.py P1 VOICE_DIR RAW_DIR OUT.mp4 "<hook>"` (splits each take at its longest pauses, places every line at its
+  subtitle time, speeds a line up to 1.2x / slows the scene up to 1.2x when Sinhala runs long, Sinhala captions, loudnorm). Check frames + volumedetect.
+- Publish like the parts: Buffer facebook type "post" + Sonap YouTube video, jobs/<date>_chernobyl_eNN_dub_part1|2/script.json.
+
 ## Weekly analysis (Monday)
 Pull the last 7 days of CineVibe posts with metrics from Buffer (list_posts includeMetrics + get_aggregated_post_metrics),
 rank by views/reach and engagement per hour-of-day and weekday, check follower trend if available,
