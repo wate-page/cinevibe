@@ -48,6 +48,12 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 - Buffer free plan allows 10 scheduled posts at a time - check the queue first.
 - Finished files go to `C:\Users\User\Documents\cinevibe\finished` (owner's folder for finals).
 
+## Notes (8 Dec 2026)
+- Hijack E02 keyframe seeks on the PC took 20-40 s each (HEVC mp4): instead stream-copy the needed ranges (~0.2 MB/s into _work, ~60 s per minute of video) and do sheets + cut.sh in the cloud.
+- AI Studio flash TTS daily quota can be used up (resets ~13:40 Colombo); gemini-2.5-pro-preview-tts (same Kore voice, ?model=gemini-2.5-pro-preview-tts) has its own quota.
+- tools/aistudio_opus.js: in-page voice picker + runner + WebCodecs opus encoder; pull with cvNext() and tools/opus_collect.py. With the pane hidden the page is throttled:
+  keep polling with short javascript_tool calls (each wakes the page, ~30 s per take); javascript_tool calls time out at 45 s.
+
 ## PC speed notes (2 slow cores, 180 s per device_bash call)
 - Contact sheets: keyframe-only seeks run in parallel, ~5 s/frame with 10-12 at once:
   `ffmpeg -v error -skip_frame nokey -ss T -i SRC -frames:v 1 -vf scale=320:-2 f/T.jpg &` ... `wait`. Tar the frames into $HOME/mnt/cinevibe/_work, stage, tile in the cloud.

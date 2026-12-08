@@ -1,7 +1,7 @@
 {
  "id": "2026-12-08_hijack_e02_part1",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E02",
  "part": 1,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E02.1080p.WEBRip.x265[eztv.re].mp4",
@@ -979,5 +979,10 @@
  "duration": 371.12,
  "thumbnail_offset_ms": 95000,
  "covers": "Sam offers the leader help (they started too early); passport check, gun to Sam's head; hijacker unlocks Sam's phone and reads Marsha's 'do not get on that plane'; two passengers attack a hijacker and are subdued; Daniel calls ex Zahra (counter-terrorism) with KA29; attackers tied, 'whose idea was it'; 'final warning' announcement; London -> Dubai ATC, 'false alarm', Emirati controller doubts; Sam advises the leader, autopilot heading 320 to Heathrow; airport CCTV request; a woman dragged to economy, passengers think Sam turned traitor; Marsha told it's a false alarm (cliffhanger)",
- "skipped": "Alice's school-run/appendix scenes, Zahra driving, cockpit small talk, injured-woman supply argument, repeated 'sit down' shouting"
+ "skipped": "Alice's school-run/appendix scenes, Zahra driving, cockpit small talk, injured-woman supply argument, repeated 'sit down' shouting",
+ "buffer_post_id": "6b1786b92b7208a761469345",
+ "scheduled_for": "2026-12-08T20:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "GitHub Bad credentials (Sonap token invalid/expired) on import_media github_path (8 Dec); Drive media_url import also returns Bad Request. Reconnect GitHub in Sonap, then schedule or upload manually."
 }

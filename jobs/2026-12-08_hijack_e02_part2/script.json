@@ -1,7 +1,7 @@
 {
  "id": "2026-12-08_hijack_e02_part2",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E02",
  "part": 2,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E02.1080p.WEBRip.x265[eztv.re].mp4",
@@ -973,5 +973,10 @@
  "duration": 348.4,
  "thumbnail_offset_ms": 105000,
  "covers": "Dubai official checks airport CCTV and finds guard Neela left mid-shift 'sick'; Baghdad control calls KA29, Sam warns of fighter jets; Anna answers, Baghdad demands Captain Allen; Robin refuses until a crew member is held at gunpoint, then confirms 'all safe' with his date of birth; Sam to the leader: nobody knows - that's success; London ATC: Alice questions the 'false alarm'; Baghdad shares radar: heading 323 instead of 320 - a silent call for help; Sam and Robin chatting secretly through the seat-back game; Dubai official at Neela's house with 'cleaners', gun pointed at him (cliffhanger + tease of E03)",
- "skipped": "Alice dropping her son at school, Zahra/Daniel second call, Fatima birthday call, blood/bathroom shots at Neela's house, end credits"
+ "skipped": "Alice dropping her son at school, Zahra/Daniel second call, Fatima birthday call, blood/bathroom shots at Neela's house, end credits",
+ "buffer_post_id": "6b178bcfca111b1e872f124b",
+ "scheduled_for": "2026-12-08T22:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "GitHub Bad credentials (Sonap token invalid/expired) on import_media github_path (8 Dec); Drive media_url import also returns Bad Request. Reconnect GitHub in Sonap, then schedule or upload manually."
 }
