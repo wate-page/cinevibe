@@ -2,7 +2,7 @@
  "id": "2026-12-08_chernobyl_e01_dub_part2",
  "type": "post",
  "style": "sinhala_dub",
- "status": "awaiting_voice",
+ "status": "scheduled",
  "show": "Chernobyl S01E01",
  "part": 2,
  "source": "Chernobyl (2019) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC 5.1 Silence)/Chernobyl (2019) - S01E01 - 1.23.45 (1080p BluRay x265 Silence).mkv",
@@ -18,12 +18,12 @@
   "O": "Orus (Bryukhanov, Zharkov, Shcherbina)",
   "F": "Fenrir (Fomin, Misha, Stolyarchuk, Perevozchenko)"
  },
- "voice_files": "reuse jobs/2026-12-08_chernobyl_e01_dub_part1/voice/*.ogg (already made: n5_K, n7_K, d15_K, d9_A/F, d10_A/F, d11_C/K, d12_C, d13_A/C, d14_K, d15_A/C/F, d16_A/C/F, d17_C, d18_C)",
+ "voice_files": "Part 1 voice/*.ogg + new voice/*.ogg (d9_O,d10_O,d13_O,d14_O,d18_O,d12_F,d17_F,n8_K)",
  "hook": "චර්නොබිල් 1 - 2 කොටස",
  "post": "posts/2026-12-08_chernobyl_e01_dub_part2.mp4",
  "thumbnail": "thumbnails/2026-12-08_chernobyl_e01_dub_part2.jpg",
- "thumbnail_offset_ms": 150000,
- "duration": null,
+ "thumbnail_offset_ms": 255000,
+ "duration": 490.7,
  "description": "චර්නොබිල් 1 - 2 කොටස, සිංහල හඬින් 🎬☢️\nබලධාරීන් නගරය වහලා ඇත්ත හංගනවා. සිට්නිකොව් වහලයට ගිහින් දකින්නේ විවෘත වුණ හරය.\nඊළඟට ලෙගසොව් සහ ෂර්බිනා චර්නොබිල් වලට.\n\nCineVibe Follow කරන්න 🎬 යාළුවන්ටත් Share කරන්න 🙏\n\n#CineVibe #SinhalaDubbed #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Chernobyl #චර්නොබිල් #HBO #TrueStory #SinhalaHandin",
  "segments_used": [
   [
@@ -81,16 +81,10 @@
  ],
  "covers": "Bryukhanov/Fomin get Dyatlov's report; 'not great, not horrifying'; people watch from the bridge; Akimov and Toptunov decide to open the valves by hand; bunker meeting, Zharkov seals the city; Sitnikov's 200 roentgen and graphite, sent to the roof; Shcherbina calls Legasov",
  "skipped": "Lyudmilla scenes, ambulance and hospital, firemen on the roof (graphic burns), Sitnikov vomiting close-up",
- "notes": "AI Studio quota ('Quota limit reached') hit at 18:15 on 7 Dec before the Orus (officials) takes were made; Part 2 is fully planned and its raws are staged on the PC (_work/e01dub).",
- "missing_takes": [
-  "d9_O",
-  "d10_O",
-  "d13_O",
-  "d14_O",
-  "d15_O",
-  "d18_O",
-  "n8_K",
-  "d12_F (redo: take was truncated)",
-  "d17_F (redo: take was truncated)"
- ]
+ "notes": "AI Studio quota ('Quota limit reached') hit at 18:15 on 7 Dec before the Orus (officials) takes were made; Part 2 is fully planned and its raws are staged on the PC (_work/e01dub). 8 Dec: missing Orus/Fenrir/n8 takes made with AI Studio gemini-2.5-pro-preview-tts (flash daily quota was used up); d15 Orus lines ('So?', 'What game is this?') dropped (take failed).",
+ "buffer_post_id": "6b177c762b7208a761419872",
+ "scheduled_for": "2026-12-08T17:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "GitHub Bad credentials (Sonap token invalid/expired) on import_media github_path, and media_url import to Drive returned Bad Request (8 Dec). Reconnect GitHub in Sonap, then schedule/upload manually."
 }
