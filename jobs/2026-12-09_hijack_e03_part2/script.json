@@ -1,7 +1,7 @@
 {
  "id": "2026-12-09_hijack_e03_part2",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E03",
  "part": 2,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E03.1080p.WEBRip.x265[eztv.re].mp4",
@@ -730,5 +730,16 @@
   }
  ],
  "covers": "Marsha's lecture (Schrodinger's cat); Sam asks Yussuf for proof; steward Arthur: a bullet was found in the economy toilet; drawings A (bullet) / B (blank); foreign secretary on her way, manifest requested; Daniel offers to run the names; leader's voicemail 'operation has commenced, your move'; water only; PNC check: only Jonty Collins; water-service trick, reading light = B; Sam: B for blanks; Daniel: five passengers don't exist; Sam + Hugo plan to isolate the old hijacker; Nasir beaten, chaos, Hugo freezes; Sam ambushes the old hijacker in the galley, Lizzy missing, 'pull the trigger' (cliffhanger + tease of E04)",
- "skipped": "foreign secretary's walk/Boris-bike joke, Bucharest ATC chatter, lesser criminal records list, repeated 'sit down' shouting, end credits"
+ "skipped": "foreign secretary's walk/Boris-bike joke, Bucharest ATC chatter, lesser criminal records list, repeated 'sit down' shouting, end credits",
+ "post": "posts/2026-12-09_hijack_e03_part2.mp4",
+ "thumbnail": "thumbnails/2026-12-09_hijack_e03_part2.jpg",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "sonap_error": "GitHub Bad credentials (Sonap token invalid/expired) on import_media github_path (9 Dec); Drive media_url import returns Bad Request (even for a small jpg). Reconnect GitHub in Sonap, then schedule or upload manually.",
+ "finished_pc": "C:\\Users\\User\\Documents\\cinevibe\\finished\\2026-12-09_hijack_e03_part2.mp4",
+ "buffer_post_id": "6b18dd8e6c8b830c75fc74bc",
+ "scheduled_for": "2026-12-09T22:30:00+05:30",
+ "duration": 311.68,
+ "thumbnail_offset_ms": 290000,
+ "youtube_title": "Hijack EP3 Part 2 සිංහලෙන් | B කියන්නේ බ්ලෑන්ක්ස්! | Sinhala Movie Recap"
 }

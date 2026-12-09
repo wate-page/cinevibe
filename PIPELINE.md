@@ -54,6 +54,14 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 - tools/aistudio_opus.js: in-page voice picker + runner + WebCodecs opus encoder; pull with cvNext() and tools/opus_collect.py. With the pane hidden the page is throttled:
   keep polling with short javascript_tool calls (each wakes the page, ~30 s per take); javascript_tool calls time out at 45 s.
 
+## Notes (9 Dec 2026)
+- PC copies were fast today: 32 stream-copied ranges (1530 s, 355 MB) cut locally in <60 s and dd'ed into _work at ~7 MB/s; staging 2 tars took ~3 min.
+- HEVC 10-bit decode in the cloud is slow (2 cores): run frame extraction / cut.sh in the background (nohup) and never run parallel ffmpeg seeks (load 13 stalls everything).
+  Only cut the shots the narration needs: ceil((voice_s + 0.95)/4)+1 per section.
+- tools/aistudio_opus.js can be loaded without pasting: eval(trustedTypes.createPolicy('cv'+Date.now(),{createScript:s=>s}).createScript(await (await fetch(RAW_URL)).text()));
+  the job list can be fetched the same way (push tts_jobs.json first). AI Studio flash quota was fine for 38 takes.
+- English SDH subtitles (mov_text, stream 0:4 on Hijack) extract in seconds on the PC: use them to plan the story.
+
 ## PC speed notes (2 slow cores, 180 s per device_bash call)
 - Contact sheets: keyframe-only seeks run in parallel, ~5 s/frame with 10-12 at once:
   `ffmpeg -v error -skip_frame nokey -ss T -i SRC -frames:v 1 -vf scale=320:-2 f/T.jpg &` ... `wait`. Tar the frames into $HOME/mnt/cinevibe/_work, stage, tile in the cloud.
