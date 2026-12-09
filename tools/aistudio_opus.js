@@ -1,5 +1,6 @@
 // CineVibe AI Studio in-page helper (8 Dec 2026): voice picker, batch runner, WebCodecs opus encoder, cvNext() pieces.
-// Paste once after "Create new dialog". cvBatch([[key, voiceLetter, text], ...], scene) runs in the background;
+// 9 Dec: cvRun counts NEW error messages (old ones stay on the page) and waits up to 240 s.
+// Load it with: eval(await (await fetch(RAW_URL)).text()) or paste once after "Create new dialog". cvBatch([[key, voiceLetter, text], ...], scene) runs in the background;
 // poll ({busy:cvBusy, log:cvLog}); then call cvNext() repeatedly (each result is saved to a tool-results file)
 // and run: python3 tools/opus_collect.py TOOL_RESULTS_DIR OUTDIR
 window.cvSet=(lab,txt)=>{const t=[...document.querySelectorAll('textarea')].find(x=>x.getAttribute('aria-label')===lab);const s=Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype,'value').set;s.call(t,txt);t.dispatchEvent(new Event('input',{bubbles:true}));t.dispatchEvent(new Event('change',{bubbles:true}));t.dispatchEvent(new Event('blur',{bubbles:true}));return t.value.length};
@@ -10,11 +11,11 @@ window.cvVoice=async(name)=>{let ov=document.querySelector('.cdk-overlay-contain
 window.cvTakes=window.cvTakes||{}; window.cvEnc=window.cvEnc||{}; window.cvQ=window.cvQ||[]; window.cvLog=window.cvLog||[];
 window.cvVN={K:'Kore',C:'Charon',A:'Algenib',O:'Orus',F:'Fenrir'};
 window.cvRun=async(key,txt)=>{cvSet('Speech block text',txt); await new Promise(r=>setTimeout(r,600));
- const old=(document.querySelector('audio')||{}).src||''; const before=document.body.innerText.length;
+ const old=(document.querySelector('audio')||{}).src||''; const cnt=()=>(document.body.innerText.match(/stopped unexpectedly|uota|Failed to generate/g)||[]).length; const c0=cnt();
  const run=[...document.querySelectorAll('button')].find(b=>/^Run/.test(b.innerText.trim())); run.click();
- for(let i=0;i<170;i++){await new Promise(r=>setTimeout(r,1000)); const a=document.querySelector('audio');
+ for(let i=0;i<240;i++){await new Promise(r=>setTimeout(r,1000)); const a=document.querySelector('audio');
   if(a&&a.src&&a.src!==old&&a.duration>0&&isFinite(a.duration)){const buf=await (await fetch(a.src)).arrayBuffer(); cvTakes[key]={buf,dur:a.duration}; return {key,dur:a.duration,secs:i};}
-  const e=(document.body.innerText.match(/(Quota[^\n]*|quota[^\n]*|Failed[^\n]*|stopped unexpectedly[^\n]*|Http[^\n]*)/)||[])[0]; if(e&&i>2) {return {key,err:e,secs:i};}}
+  if(cnt()>c0){const e=(document.body.innerText.match(/(Quota[^\n]*|quota[^\n]*|Failed[^\n]*|stopped unexpectedly[^\n]*)/)||[])[0]; return {key,err:e,secs:i};}}
  return {key,pending:true}};
 window.cvEncode=async(key)=>{const t=cvTakes[key]; const ac=new OfflineAudioContext(1,24000,24000); const ab=await ac.decodeAudioData(t.buf.slice(0)); const pcm=ab.getChannelData(0);
  const pk=[]; const enc=new AudioEncoder({output:(c)=>{const d=new Uint8Array(c.byteLength);c.copyTo(d);pk.push(d)},error:(e)=>{console.log(e)}});
