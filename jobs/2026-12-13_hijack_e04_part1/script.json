@@ -1,7 +1,7 @@
 {
  "id": "2026-12-13_hijack_e04_part1",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E04",
  "part": 1,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E04.1080p.WEBRip.x265[eztv.re].mp4",
@@ -970,5 +970,15 @@
    "voice_key": "p1s20",
    "voice_s": 23.29
   }
- ]
+ ],
+ "video": "posts/2026-12-13_hijack_e04_part1.mp4",
+ "thumbnail": "thumbnails/2026-12-13_hijack_e04_part1.jpg",
+ "duration": 442.0,
+ "buffer_post_id": "6b1e737157640054286e8f14",
+ "scheduled_for": "2026-12-13T20:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "youtube_error": "Sonap import_media: GitHub Bad credentials (Sonap's GitHub token expired); upload manually",
+ "planned_youtube_slot": "2026-12-13T15:00:00Z",
+ "finished_copy": "not saved: PC disconnected from the bridge before the copy"
 }
