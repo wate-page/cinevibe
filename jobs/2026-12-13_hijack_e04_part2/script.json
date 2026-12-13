@@ -1081,11 +1081,11 @@
  "duration": 476.12,
  "buffer_post_id": "6b1e756f57640054286f2e57",
  "scheduled_for": "2026-12-13T22:30:00+05:30",
- "sonap_post_id": null,
- "youtube_scheduled_for": null,
- "youtube_error": "Sonap import_media: GitHub Bad credentials (Sonap's GitHub token expired); upload manually",
+ "sonap_post_id": "7ad84810-0c57-4b9c-a27f-96dec62fb13c",
+ "youtube_scheduled_for": "2026-12-13T17:46:00Z",
  "planned_youtube_slot": "2026-12-13T17:00:00Z",
  "finished_copy": "not saved: PC disconnected from the bridge before the copy",
  "published_at": "2026-12-13T22:29:27+05:30",
- "note": "Owner asked to publish now; sent via Buffer shareNow ~1 min before its 22:30 slot"
+ "note": "Owner asked to publish now; sent via Buffer shareNow ~1 min before its 22:30 slot",
+ "sonap_media_id": "0af5fc8c-3bba-4462-b79f-1924ca085c77"
 }

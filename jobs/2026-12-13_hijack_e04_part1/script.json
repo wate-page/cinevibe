@@ -976,11 +976,11 @@
  "duration": 442.0,
  "buffer_post_id": "6b1e737157640054286e8f14",
  "scheduled_for": "2026-12-13T20:30:00+05:30",
- "sonap_post_id": null,
- "youtube_scheduled_for": null,
- "youtube_error": "Sonap import_media: GitHub Bad credentials (Sonap's GitHub token expired); upload manually",
+ "sonap_post_id": "825aae03-3a7c-460b-b992-0c61766f0461",
+ "youtube_scheduled_for": "2026-12-13T17:41:00Z",
  "planned_youtube_slot": "2026-12-13T15:00:00Z",
  "finished_copy": "not saved: PC disconnected from the bridge before the copy",
  "published_at": "2026-12-13T20:31:20+05:30",
- "facebook_url": "https://www.facebook.com/reel/2226491944567798/"
+ "facebook_url": "https://www.facebook.com/reel/2226491944567798/",
+ "sonap_media_id": "b5b540eb-af9f-4d99-8e5e-eb816feac10a"
 }
