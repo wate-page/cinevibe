@@ -110,3 +110,12 @@ Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 Pull the last 7 days of CineVibe posts with metrics from Buffer (list_posts includeMetrics + get_aggregated_post_metrics),
 rank by views/reach and engagement per hour-of-day and weekday, check follower trend if available,
 rewrite `schedule.json` slots (different times per day are fine), and log the summary to `reports/<date>.md`.
+
+## Notes (14 Dec 2026)
+- CLEAN CAPTIONS (owner, 14 Dec): tools/render.py chunks() now splits captions at sentence ends first, then commas, then balanced word groups;
+  a caption never runs one sentence into the next (no "...වෙලා. ඔහුගේ" fragments). Keep narration sentences short (<= ~42 chars between commas/full stops).
+- Whole-episode stream copy is fastest: 2 halves (-t 1400 / -ss 1400, video only, ~6 s each on the PC, dd ~30 s each into _work/hj5), stage each half in its own call (~3-6 min, re-call after a timeout).
+  Run ffmpeg on the PC in the foreground (nohup jobs die when the device_bash call ends).
+- Contact sheets from `fps=1/4` show each label's frame ~2 s after the label, i.e. the middle of a 4 s shot cut at that label (checked by image matching) - cut at the label as usual.
+- `while read` loops around cut.sh need `</dev/null` on the ffmpeg call, or ffmpeg eats the shot list.
+- AI Studio flash TTS quota ran out after 8 takes at ~08:20 Colombo; gemini-2.5-pro-preview-tts (same Kore voice) did the other 42 without errors, ~12 s per take.

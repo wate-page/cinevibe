@@ -34,15 +34,47 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
+def _balanced(text, n):
+    """split one clause into k near-equal word groups (k = fewest pieces <= n chars)"""
+    words = text.split()
+    k = max(1, -(-len(text) // n))
+    while True:
+        target, out, cur = len(text) / k, [], ""
+        for w in words:
+            if cur and len(cur) + 1 + len(w) > target * 1.15 and len(out) < k - 1:
+                out.append(cur); cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        out.append(cur)
+        if all(len(o) <= n for o in out) or k > len(words): return out
+        k += 1
+
+
 def chunks(text, n):
-    """split a caption into short pieces (<= n chars) at spaces/commas"""
-    words, out, cur = text.split(), [], ""
-    for w in words:
-        if cur and len(cur) + 1 + len(w) > n:
-            out.append(cur); cur = w
+    """clean captions (owner, 14 Dec 2026): never run one sentence into the next.
+    Split at sentence ends (. ? !) first, then at commas, then into balanced word groups;
+    a very short sentence joins its neighbour only when both fit on one caption."""
+    import re
+    sents = [s.strip() for s in re.split(r'(?<=[.?!])\s+', text.strip()) if s.strip()]
+    pieces = []
+    for s in sents:
+        if len(s) <= n:
+            pieces.append(s); continue
+        clauses = [c.strip() for c in re.split(r'(?<=,)\s+', s) if c.strip()]
+        cur = ""
+        for c in clauses:
+            if cur and len(cur) + 1 + len(c) <= n:
+                cur += " " + c
+            else:
+                if cur: pieces.extend(_balanced(cur, n) if len(cur) > n else [cur])
+                cur = c
+        if cur: pieces.extend(_balanced(cur, n) if len(cur) > n else [cur])
+    out = []
+    for p in pieces:  # glue tiny sentences ("ඉවරයි.") to the previous caption if they fit
+        if out and (len(p) < 12 or len(out[-1]) < 12) and len(out[-1]) + 1 + len(p) <= n:
+            out[-1] += " " + p
         else:
-            cur = (cur + " " + w).strip()
-    if cur: out.append(cur)
+            out.append(p)
     return out
 
 
