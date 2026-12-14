@@ -1,7 +1,7 @@
 {
  "id": "2026-12-15_hijack_e05_dubai_reel",
  "type": "reel",
- "status": "awaiting_voice",
+ "status": "scheduled",
  "show": "Hijack S01E05",
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E05.1080p.WEBRip.x265[eztv.re].mp4",
  "tts": "aistudio",
@@ -26,5 +26,57 @@
     "මේකට පැහැරගත්ත යානයත් එක්ක මොකද සම්බන්ධය? CineVibe Follow කරන්න!"
    ]
   }
- ]
+ ],
+ "buffer_post_id": "6b203ba9ca9be59ed7c61c72",
+ "scheduled_for": "2026-12-15T12:35:00+05:30",
+ "segments": [
+  [
+   744.8,
+   747.2
+  ],
+  [
+   756.8,
+   759.2
+  ],
+  [
+   764.8,
+   767.2
+  ],
+  [
+   776.8,
+   779.2
+  ],
+  [
+   780.8,
+   783.2
+  ],
+  [
+   788.8,
+   791.2
+  ],
+  [
+   792.8,
+   795.2
+  ],
+  [
+   800.8,
+   803.2
+  ],
+  [
+   808.8,
+   811.2
+  ],
+  [
+   816.8,
+   819.2
+  ],
+  [
+   820.8,
+   823.2
+  ]
+ ],
+ "final": "reels/2026-12-15_hijack_e05_dubai_reel.mp4",
+ "thumbnail": "thumbnails/2026-12-15_hijack_e05_dubai_reel.jpg",
+ "youtube": "not sent (owner: reels Facebook only)",
+ "week_reel_count": "part of 19 Hijack reels, 14-20 Dec"
 }

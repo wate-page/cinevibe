@@ -1,7 +1,7 @@
 {
  "id": "2026-12-15_hijack_e05_kai_reel",
  "type": "reel",
- "status": "awaiting_voice",
+ "status": "scheduled",
  "show": "Hijack S01E05",
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E05.1080p.WEBRip.x265[eztv.re].mp4",
  "tts": "aistudio",
@@ -26,5 +26,57 @@
     "කායි බේරෙයිද? CineVibe Follow කරන්න, Share කරන්න!"
    ]
   }
- ]
+ ],
+ "buffer_post_id": "6b203bab22b5db086d3eec8c",
+ "scheduled_for": "2026-12-15T17:45:00+05:30",
+ "segments": [
+  [
+   840.8,
+   843.2
+  ],
+  [
+   848.8,
+   851.2
+  ],
+  [
+   852.8,
+   855.2
+  ],
+  [
+   856.8,
+   859.2
+  ],
+  [
+   876.8,
+   879.2
+  ],
+  [
+   880.8,
+   883.2
+  ],
+  [
+   884.8,
+   887.2
+  ],
+  [
+   892.8,
+   895.2
+  ],
+  [
+   900.8,
+   903.2
+  ],
+  [
+   2724.8,
+   2727.2
+  ],
+  [
+   2728.8,
+   2731.2
+  ]
+ ],
+ "final": "reels/2026-12-15_hijack_e05_kai_reel.mp4",
+ "thumbnail": "thumbnails/2026-12-15_hijack_e05_kai_reel.jpg",
+ "youtube": "not sent (owner: reels Facebook only)",
+ "week_reel_count": "part of 19 Hijack reels, 14-20 Dec"
 }

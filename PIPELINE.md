@@ -7,7 +7,18 @@ and series in the owner's PC folder `C:\Users\User\Documents\videos`.
 Finished files are also saved to `C:\Users\User\Documents\cinevibe`.
 
 ## Rules
-- DAILY (owner, 5 Dec 2026, from 6 Dec): NO REEL any more. Every MORNING make TWO EPISODE PARTS (Part 1 + Part 2, each 5-10 min) from ONE episode
+- REELS + SUMMARY POSTS (owner, 15 Dec 2026): 19 extra Facebook reels in the week 14-20 Dec, ALL from Hijack (the current show), on top of the
+  daily Part 1 + Part 2: 3 made on 15 Dec, then 3 a day 16-19 Dec and 4 on Sun 20 Dec, at schedule.json reel1/reel2/reel3 (12:35/17:45/19:15; a 4th at 21:30).
+  Reel = vertical 1080x1920, 20-30 s, 9-11 shots of 2.4 s (`cut.sh ... reel START+0.8:2.4`, START = contact-sheet label), one Kore take (voice/p0.wav,
+  atempo <= 1.15 to fit), render.py, hook on top, clean captions, last line "CineVibe Follow කරන්න, Share කරන්න!" + when the next part airs.
+  Use Hijack scenes NOT in any jobs/*/script.json segments (unused stretches of recapped episodes, side stories: Dubai house, Kai, Marsha/Daniel, COBR, passengers).
+  Facebook ONLY (Buffer type "reel", #reels #fbreels), no YouTube Shorts. jobs/<date>_hijack_eNN_<name>_reel. Gore check every shot at 2 fps.
+  SUMMARY POST: the day after a series' (or film's) LAST part goes out, post a readable Sinhala story summary at schedule.json `summary` (10:30):
+  `python3 tools/summary_cards.py jobs/<date>_<show>_summary/cards.json OUT` -> 5-6 cards (1080x1350, frame + yellow title + 3-5 Sinhala sentences, k/n),
+  first card = what the show is, middle = the story in order, last = the ending + Follow/Share; push the cards and create ONE Buffer facebook "post" with
+  all cards as image assets ({"image":{"url":raw URL,"metadata":{"altText":...}}}) and a caption telling the whole story in 3-4 short Sinhala paragraphs + hashtags.
+  No nudity/gore in card frames. Chernobyl's was posted 15 Dec; Hijack's goes out on 17 Dec (E07 ends 16 Dec), then each later show when it ends.
+- DAILY (owner, 5 Dec 2026, from 6 Dec): NO REEL any more (but see REELS above for 14-20 Dec). Every MORNING make TWO EPISODE PARTS (Part 1 + Part 2, each 5-10 min) from ONE episode
   and SCHEDULE both in Buffer + Sonap at that day's `schedule.json` slots `part1` / `part2` (mode `customScheduled`, never `shareNow`).
   Each part is a Sinhala narrated RECAP: short zoomed shots picked from the episode + Sinhala narration + captions, original sound muted.
   Skip the less important scenes (side talk, slow stretches, repeats) so the two parts follow the main story in order. Never upload the episode or long unchanged stretches.

@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-15_chernobyl_summary",
+ "type": "summary",
+ "status": "scheduled",
+ "show": "Chernobyl S01 (complete)",
+ "cards": [
+  "jobs/2026-12-15_chernobyl_summary/cards/2026-12-15_chernobyl_summary_1.jpg",
+  "jobs/2026-12-15_chernobyl_summary/cards/2026-12-15_chernobyl_summary_2.jpg",
+  "jobs/2026-12-15_chernobyl_summary/cards/2026-12-15_chernobyl_summary_3.jpg",
+  "jobs/2026-12-15_chernobyl_summary/cards/2026-12-15_chernobyl_summary_4.jpg",
+  "jobs/2026-12-15_chernobyl_summary/cards/2026-12-15_chernobyl_summary_5.jpg",
+  "jobs/2026-12-15_chernobyl_summary/cards/2026-12-15_chernobyl_summary_6.jpg"
+ ],
+ "buffer_post_id": "6b203b9bca9be59ed7c6189c",
+ "scheduled_for": "2026-12-15T10:30:00+05:30",
+ "tool": "tools/summary_cards.py cards.json"
+}
