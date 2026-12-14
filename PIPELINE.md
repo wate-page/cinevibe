@@ -119,3 +119,5 @@ rewrite `schedule.json` slots (different times per day are fine), and log the su
 - Contact sheets from `fps=1/4` show each label's frame ~2 s after the label, i.e. the middle of a 4 s shot cut at that label (checked by image matching) - cut at the label as usual.
 - `while read` loops around cut.sh need `</dev/null` on the ffmpeg call, or ffmpeg eats the shot list.
 - AI Studio flash TTS quota ran out after 8 takes at ~08:20 Colombo; gemini-2.5-pro-preview-tts (same Kore voice) did the other 42 without errors, ~12 s per take.
+- The owner's PC drive (C:) was 100% full on 14 Dec: device_commit_files of the finals failed until today's _work/hj5 scratch copies were emptied (`: > file`, no delete). Empty each day's raw copies after staging.
+- Gore check: look at every shot near Lewis's wounds at 2 fps (not only the 4 s sheet); drop shots that show the bloodied chest, hand or the crime-scene laptop (E05: 48, 60, 1048, 2076, 2300, 2400, 2404, 2420, 2652).

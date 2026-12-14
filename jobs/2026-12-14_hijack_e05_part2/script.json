@@ -1,7 +1,7 @@
 {
  "id": "2026-12-14_hijack_e05_part2",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E05",
  "part": 2,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E05.1080p.WEBRip.x265[eztv.re].mp4",
@@ -1667,5 +1667,14 @@
  ],
  "video": "posts/2026-12-14_hijack_e05_part2.mp4",
  "thumbnail": "thumbnails/2026-12-14_hijack_e05_part2.jpg",
- "skipped": "slow approach/landing filler (1524-1530, 2244-2256), Dubai house walk-through details, Lewis close-ups with blood, Dubai crime-scene photos 2648, end credits"
+ "skipped": "slow approach/landing filler (1524-1530, 2244-2256), Dubai house walk-through details, Lewis close-ups with blood, Dubai crime-scene photos 2648, end credits",
+ "buffer_post_id": "6b1f68b2409ff95798ac9edb",
+ "scheduled_for": "2026-12-14T22:30:00+05:30",
+ "duration": 384.0,
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "planned_youtube_slot": "2026-12-14T17:00:00Z",
+ "youtube_copy": "posts/yt/2026-12-14_hijack_e05_part2_yt.mp4",
+ "sonap_error": "import_media: GitHub Bad credentials (Sonap token expired); media_url/drive import and schedule_post: Bad Request. Upload to YouTube manually.",
+ "finished_copy": "C:\\Users\\User\\Documents\\cinevibe\\finished\\2026-12-14_hijack_e05_part2.mp4 (+ .jpg)"
 }
