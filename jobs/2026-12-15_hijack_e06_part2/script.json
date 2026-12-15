@@ -1,7 +1,7 @@
 {
  "id": "2026-12-15_hijack_e06_part2",
  "type": "post",
- "status": "rendered",
+ "status": "scheduled",
  "show": "Hijack S01E06",
  "part": 2,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E06.1080p.WEBRip.x265[eztv.re].mp4",
@@ -1445,5 +1445,12 @@
  "thumbnail": "thumbnails/2026-12-15_hijack_e06_part2.jpg",
  "model": "gemini-2.5-flash-preview-tts",
  "voice_method": "AI Studio in-page opus (tools/aistudio_opus.js + tools/opus_collect.py)",
- "duration": 486.88
+ "duration": 486.88,
+ "buffer_post_id": "6b20b214f00666398ba3a735",
+ "scheduled_for": "2026-12-15T22:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "planned_youtube_slot": "2026-12-15T17:00:00Z",
+ "sonap_error": "import_media/schedule_post: GitHub Bad credentials (Sonap's GitHub token expired); media_url import: Bad Request. Owner must reconnect GitHub in Sonap, or upload to YouTube manually.",
+ "finished_copy": "C:\\Users\\User\\Documents\\cinevibe\\finished\\2026-12-15_hijack_e06_part2.mp4 (+ .jpg)"
 }

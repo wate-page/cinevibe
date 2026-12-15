@@ -132,3 +132,11 @@ rewrite `schedule.json` slots (different times per day are fine), and log the su
 - AI Studio flash TTS quota ran out after 8 takes at ~08:20 Colombo; gemini-2.5-pro-preview-tts (same Kore voice) did the other 42 without errors, ~12 s per take.
 - The owner's PC drive (C:) was 100% full on 14 Dec: device_commit_files of the finals failed until today's _work/hj5 scratch copies were emptied (`: > file`, no delete). Empty each day's raw copies after staging.
 - Gore check: look at every shot near Lewis's wounds at 2 fps (not only the 4 s sheet); drop shots that show the bloodied chest, hand or the crime-scene laptop (E05: 48, 60, 1048, 2076, 2300, 2400, 2404, 2420, 2652).
+
+## Notes (15 Dec 2026)
+- Hijack E06 (3054 s): 3 stream-copied thirds (-t 1020 / -ss 1020 -t 1020 / -ss 2040), ~6 s each on the PC, dd fast, staging ~3-6 min each (re-call after timeouts).
+  b.mkv starts at 1010.8 s, c.mkv at 2032.04 s (keyframe before -ss): label = offset + 4*i.
+- The PC drive was full again: truncated old _work tars (e04shots*, e02_part00.tar, e05shots.tar, h4/*, hj4/*) with `: >` -> 3.6 GB free; hj6 copies emptied after staging.
+- AI Studio flash TTS did all 45 takes (~14 s each) at 08:00-08:20 Colombo, no quota error.
+- Shot choice per section: pick ceil((voice+0.95)/4)+1 shots spread EVENLY over the section's list (not the first N), so the narration's later events still get their pictures.
+- Sonap still fails: GitHub Bad credentials (import_media github_path + schedule_post), media_url import = Bad Request. Needs the owner to reconnect GitHub in Sonap.
