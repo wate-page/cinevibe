@@ -1,7 +1,7 @@
 {
  "id": "2026-12-15_hijack_e06_part2",
  "type": "post",
- "status": "awaiting_voice",
+ "status": "rendered",
  "show": "Hijack S01E06",
  "part": 2,
  "source": "Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E06.1080p.WEBRip.x265[eztv.re].mp4",
@@ -594,8 +594,8 @@
    2804
   ],
   [
-   2820,
-   2824
+   2824,
+   2828
   ],
   [
    2828,
@@ -1031,7 +1031,7 @@
   {
    "clips": [
     "t_2800.mp4",
-    "t_2820.mp4",
+    "t_2824.mp4",
     "t_2828.mp4",
     "t_2840.mp4",
     "t_2848.mp4",
@@ -1387,7 +1387,6 @@
    "t_2800.mp4",
    "t_2804.mp4",
    "t_2808.mp4",
-   "t_2820.mp4",
    "t_2824.mp4",
    "t_2828.mp4",
    "t_2832.mp4",
@@ -1445,5 +1444,6 @@
  "video": "posts/2026-12-15_hijack_e06_part2.mp4",
  "thumbnail": "thumbnails/2026-12-15_hijack_e06_part2.jpg",
  "model": "gemini-2.5-flash-preview-tts",
- "voice_method": "AI Studio in-page opus (tools/aistudio_opus.js + tools/opus_collect.py)"
+ "voice_method": "AI Studio in-page opus (tools/aistudio_opus.js + tools/opus_collect.py)",
+ "duration": 486.88
 }
