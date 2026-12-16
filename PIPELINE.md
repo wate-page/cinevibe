@@ -140,3 +140,10 @@ rewrite `schedule.json` slots (different times per day are fine), and log the su
 - AI Studio flash TTS did all 45 takes (~14 s each) at 08:00-08:20 Colombo, no quota error.
 - Shot choice per section: pick ceil((voice+0.95)/4)+1 shots spread EVENLY over the section's list (not the first N), so the narration's later events still get their pictures.
 - Sonap still fails: GitHub Bad credentials (import_media github_path + schedule_post), media_url import = Bad Request. Needs the owner to reconnect GitHub in Sonap.
+
+## Notes (16 Dec 2026)
+- Videos folder was reorganised by the owner: Hijack S01 now at `videos/Hijack/Hijack.S01.1080p.WEBRip.x265[eztv.re]/` (S02 also there). Use `find` before assuming a path.
+- Hijack E07 (3126 s): thirds -t 1050 / -ss 1050 -t 1050 / -ss 2100; b offset 1040.9, c offset 2092.09 (labels b 1041+4i, c 2092+4i). Staging ~3-5 min per third.
+- AI Studio flash did all 49 part takes 08:00-08:15 Colombo, then hit the daily quota; the 3 reel takes went to gemini-2.5-pro-preview-tts (Kore) fine.
+- Never rewrite todo.txt while cutall.sh reads it (garbled lines); cut.sh in the cloud: ~3.5 s/shot alone, ~14 s/shot while the collector/other ffmpeg runs.
+- Sonap still fails (GitHub Bad credentials; media_url = Bad Request even for a 22 MB copy). Hijack is finished: summary post 17 Dec 10:30, then The Day of the Jackal S01 E01.

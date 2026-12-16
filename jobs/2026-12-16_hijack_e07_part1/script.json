@@ -1,7 +1,7 @@
 {
  "id": "2026-12-16_hijack_e07_part1",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E07",
  "part": 1,
  "source": "Hijack/Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E07.1080p.WEBRip.x265[eztv.re].mp4",
@@ -955,5 +955,31 @@
    ],
    "voice_key": "p1s23"
   }
- ]
+ ],
+ "description": "හයිජැක් 7 කොටස - 1 කොටස (අවසාන එපිසෝඩ්). පැහැරගැනීම ඉවරයි, ඒත් KA29 යානය පදවන්නේ කවුද? අමැන්ඩා කියන මගියා කොක්පිට් එක වහගෙන යානය කෙළින්ම ලන්ඩන් නගරය දිහාවට ගෙනියනවා.\nජෙට් යානා අහසේ, ආණ්ඩුවට මහා තීරණයක්. සෑම්ගේ පුතා කායි අපරාධකරුවන්ගේ අතේ.\n2 කොටස අද රෑ 10.30ට!\nCineVibe Follow කරන්න, යාළුවන්ටත් Share කරන්න 🙏\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Hijack #HijackSeries #IdrisElba #AppleTV #SinhalaRecap #Thriller",
+ "youtube_title": "Hijack EP7 Part 1 සිංහලෙන් | කොක්පිට් එකේ අමුත්තිය | Sinhala Movie Recap",
+ "youtube_body": "හයිජැක් 7 කොටස - 1 කොටස (අවසාන එපිසෝඩ්). පැහැරගැනීම ඉවරයි, ඒත් KA29 යානය පදවන්නේ කවුද? අමැන්ඩා කියන මගියා කොක්පිට් එක වහගෙන යානය කෙළින්ම ලන්ඩන් නගරය දිහාවට ගෙනියනවා.\nජෙට් යානා අහසේ, ආණ්ඩුවට මහා තීරණයක්. සෑම්ගේ පුතා කායි අපරාධකරුවන්ගේ අතේ.\n2 කොටස අද රෑ 10.30ට!\nCineVibe Subscribe කරන්න, යාළුවන්ටත් Share කරන්න 🙏\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Hijack #HijackSeries #IdrisElba #AppleTV #SinhalaRecap #Thriller",
+ "youtube_tags": [
+  "Hijack",
+  "IdrisElba",
+  "Sinhala",
+  "MovieRecap",
+  "CineVibe",
+  "AppleTV",
+  "Thriller",
+  "SriLanka",
+  "SinhalaRecap"
+ ],
+ "video": "posts/2026-12-16_hijack_e07_part1.mp4",
+ "video_sub25mb": "posts/yt/2026-12-16_hijack_e07_part1_yt.mp4",
+ "thumbnail": "thumbnails/2026-12-16_hijack_e07_part1.jpg",
+ "duration": 400.84,
+ "buffer_post_id": "6b22029e39263067903ad6bf",
+ "scheduled_for": "2026-12-16T20:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "planned_youtube_slot": "2026-12-16T15:00:00Z",
+ "sonap_error": "import_media(github_path)/schedule_post: GitHub Bad credentials (Sonap's GitHub token still expired); media_url import of the sub-25MB copy (posts/yt/...) to drive: Bad Request. Owner must reconnect GitHub in Sonap, or upload to YouTube manually.",
+ "skipped": "opening titles 156-208, bloodied pilot/co-pilot shots (464, 780-796, 880, 1337), football-team/Kai TV filler 708-728, the farm killing 1449-1473, repeated ATC calls and slow cockpit stretches",
+ "finished_copy": "C:\\Users\\User\\Documents\\cinevibe\\finished\\2026-12-16_hijack_e07_part1.mp4 (+ .jpg)"
 }

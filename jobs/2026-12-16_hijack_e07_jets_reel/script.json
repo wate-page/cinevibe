@@ -1,7 +1,7 @@
 {
  "id": "2026-12-16_hijack_e07_jets_reel",
  "type": "reel",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E07",
  "source": "Hijack/Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E07.1080p.WEBRip.x265[eztv.re].mp4",
  "tts": "aistudio",
@@ -73,7 +73,11 @@
    1760.2
   ]
  ],
- "planned_slot": "17:45",
  "youtube": "not sent (owner: reels Facebook only)",
- "week_reel_count": "part of 19 Hijack reels, 14-20 Dec"
+ "week_reel_count": "part of 19 Hijack reels, 14-20 Dec",
+ "buffer_post_id": "6b2202b33bd148c2c9a5b4ab",
+ "scheduled_for": "2026-12-16T17:45:00+05:30",
+ "duration": 26.03,
+ "final": "reels/2026-12-16_hijack_e07_jets_reel.mp4",
+ "thumbnail": "thumbnails/2026-12-16_hijack_e07_jets_reel.jpg"
 }

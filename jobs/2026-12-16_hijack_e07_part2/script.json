@@ -1,7 +1,7 @@
 {
  "id": "2026-12-16_hijack_e07_part2",
  "type": "post",
- "status": "rendering",
+ "status": "scheduled",
  "show": "Hijack S01E07",
  "part": 2,
  "source": "Hijack/Hijack.S01.1080p.WEBRip.x265[eztv.re]/Hijack.S01E07.1080p.WEBRip.x265[eztv.re].mp4",
@@ -904,5 +904,31 @@
    ],
    "voice_key": "p2s24"
   }
- ]
+ ],
+ "description": "හයිජැක් 7 කොටස - 2 කොටස (අවසාන කොටස). අමැන්ඩාගේ රහස එළියට එනවා. ඉන්ධන ඉවරයි, එන්ජින් නිවිලා, යානය ලන්ඩන් උඩින් පහළට.\nසෑම්ට මගීන් 200ම බේරගන්න පුළුවන්ද? හයිජැක් කතාවේ හුස්ම හිරවෙන අවසානය!\nහෙට උදේ හයිජැක් සාරාංශය, ඊළඟට The Day of the Jackal.\nCineVibe Follow කරන්න, යාළුවන්ටත් Share කරන්න 🙏\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Hijack #HijackSeries #IdrisElba #AppleTV #SinhalaRecap #Thriller",
+ "youtube_title": "Hijack EP7 Part 2 සිංහලෙන් | අවසාන ගොඩබෑම | Sinhala Movie Recap",
+ "youtube_body": "හයිජැක් 7 කොටස - 2 කොටස (අවසාන කොටස). අමැන්ඩාගේ රහස එළියට එනවා. ඉන්ධන ඉවරයි, එන්ජින් නිවිලා, යානය ලන්ඩන් උඩින් පහළට.\nසෑම්ට මගීන් 200ම බේරගන්න පුළුවන්ද? හයිජැක් කතාවේ හුස්ම හිරවෙන අවසානය!\nහෙට උදේ හයිජැක් සාරාංශය, ඊළඟට The Day of the Jackal.\nCineVibe Subscribe කරන්න, යාළුවන්ටත් Share කරන්න 🙏\n#CineVibe #SinhalaMovieExplain #MovieRecapSinhala #SriLanka #Hijack #HijackSeries #IdrisElba #AppleTV #SinhalaRecap #Thriller",
+ "youtube_tags": [
+  "Hijack",
+  "IdrisElba",
+  "Sinhala",
+  "MovieRecap",
+  "CineVibe",
+  "AppleTV",
+  "Thriller",
+  "SriLanka",
+  "SinhalaRecap"
+ ],
+ "video": "posts/2026-12-16_hijack_e07_part2.mp4",
+ "video_sub25mb": "posts/yt/2026-12-16_hijack_e07_part2_yt.mp4",
+ "thumbnail": "thumbnails/2026-12-16_hijack_e07_part2.jpg",
+ "duration": 363.96,
+ "buffer_post_id": "6b2202a411a78920f86198d1",
+ "scheduled_for": "2026-12-16T22:30:00+05:30",
+ "sonap_post_id": null,
+ "youtube_scheduled_for": null,
+ "planned_youtube_slot": "2026-12-16T17:00:00Z",
+ "sonap_error": "import_media(github_path)/schedule_post: GitHub Bad credentials (Sonap's GitHub token still expired); media_url import of the sub-25MB copy (posts/yt/...) to drive: Bad Request. Owner must reconnect GitHub in Sonap, or upload to YouTube manually.",
+ "skipped": "Amanda's bloodied hands/face (1781, 2001), TV news repeats 1936-1947, slow silent cockpit/cabin stretches, passengers' minor side talk, end credits 3024+",
+ "finished_copy": "C:\\Users\\User\\Documents\\cinevibe\\finished\\2026-12-16_hijack_e07_part2.mp4 (+ .jpg)"
 }
