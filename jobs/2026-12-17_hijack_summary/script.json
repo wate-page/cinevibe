@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-17_hijack_summary",
+ "type": "summary",
+ "status": "scheduled",
+ "show": "Hijack S01 (complete)",
+ "cards": [
+  "jobs/2026-12-17_hijack_summary/cards/2026-12-17_hijack_summary_1.jpg",
+  "jobs/2026-12-17_hijack_summary/cards/2026-12-17_hijack_summary_2.jpg",
+  "jobs/2026-12-17_hijack_summary/cards/2026-12-17_hijack_summary_3.jpg",
+  "jobs/2026-12-17_hijack_summary/cards/2026-12-17_hijack_summary_4.jpg",
+  "jobs/2026-12-17_hijack_summary/cards/2026-12-17_hijack_summary_5.jpg",
+  "jobs/2026-12-17_hijack_summary/cards/2026-12-17_hijack_summary_6.jpg"
+ ],
+ "frames_from": "posts/ Hijack part videos (cropped above the captions): e01p1 170/290, e03p1 20/50, e06p2 260, e07p2 290",
+ "buffer_post_id": "6b236352df101201b0d19cfe",
+ "scheduled_for": "2026-12-17T10:30:00+05:30",
+ "tool": "tools/summary_cards.py cards.json"
+}

@@ -147,3 +147,9 @@ rewrite `schedule.json` slots (different times per day are fine), and log the su
 - AI Studio flash did all 49 part takes 08:00-08:15 Colombo, then hit the daily quota; the 3 reel takes went to gemini-2.5-pro-preview-tts (Kore) fine.
 - Never rewrite todo.txt while cutall.sh reads it (garbled lines); cut.sh in the cloud: ~3.5 s/shot alone, ~14 s/shot while the collector/other ffmpeg runs.
 - Sonap still fails (GitHub Bad credentials; media_url = Bad Request even for a 22 MB copy). Hijack is finished: summary post 17 Dec 10:30, then The Day of the Jackal S01 E01.
+
+## Notes (17 Dec 2026)
+- device_bash on the PC failed 5 times in a row at 09:45 Colombo (device_list_dir / stage / commit still worked). Episodes are 0.7-1.5 GB, over the
+  400 MB per-file stage limit, so NOTHING can be cut without the PC shell: The Day of the Jackal E01 Parts 1+2 and the 3 Hijack reels were not made on 17 Dec.
+  Next run: start Jackal E01 (file `videos/The Day Of The Jackal Season 1 Mp4 1080p/The Day Of The Jackal S01E01.mp4`, 1.42 GB, ~60 min).
+- Summary cards can be made without the PC from the repo's posts/ videos: crop 767x540 at y=60 (above the burned captions, below the hook).
