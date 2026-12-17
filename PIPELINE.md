@@ -151,5 +151,6 @@ rewrite `schedule.json` slots (different times per day are fine), and log the su
 ## Notes (17 Dec 2026)
 - device_bash on the PC failed 5 times in a row at 09:45 Colombo (device_list_dir / stage / commit still worked). Episodes are 0.7-1.5 GB, over the
   400 MB per-file stage limit, so NOTHING can be cut without the PC shell: The Day of the Jackal E01 Parts 1+2 and the 3 Hijack reels were not made on 17 Dec.
+  Cause found: device_commit_files said "device disk full" (C: full again, as on 14-15 Dec) - the PC VM shell likely cannot start. Owner must free space on C:.
   Next run: start Jackal E01 (file `videos/The Day Of The Jackal Season 1 Mp4 1080p/The Day Of The Jackal S01E01.mp4`, 1.42 GB, ~60 min).
 - Summary cards can be made without the PC from the repo's posts/ videos: crop 767x540 at y=60 (above the burned captions, below the hook).
