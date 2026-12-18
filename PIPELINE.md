@@ -154,3 +154,10 @@ rewrite `schedule.json` slots (different times per day are fine), and log the su
   Cause found: device_commit_files said "device disk full" (C: full again, as on 14-15 Dec) - the PC VM shell likely cannot start. Owner must free space on C:.
   Next run: start Jackal E01 (file `videos/The Day Of The Jackal Season 1 Mp4 1080p/The Day Of The Jackal S01E01.mp4`, 1.42 GB, ~60 min).
 - Summary cards can be made without the PC from the repo's posts/ videos: crop 767x540 at y=60 (above the burned captions, below the hook).
+
+## Notes (18 Dec 2026)
+- device_bash on the PC failed again at 07:45-07:55 Colombo ("Workspace unavailable ... failed to start", then "failed in the device workspace" x3);
+  device_list_dir / tiny device_commit_files still worked. Jackal E01 (1.42 GB) is over the 400 MB stage limit, so Jackal E01 Parts 1+2 were NOT made on 18 Dec either.
+  _work still holds ~2.5 GB of old scratch copies (hj3/p1.tar, p2.tar, hj/shots.tar, e01dub/*, r_*.mkv, hj2/*.mp4, e02raw/*); truncating them by committing empty files
+  over them was blocked by auto mode. Owner: free space on C: (e.g. delete Documents\cinevibe\_work's old .mkv/.mp4/.tar files) and restart the Claude desktop app.
+  Next run: still start Jackal E01.
