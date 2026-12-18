@@ -22,6 +22,7 @@
  "scheduled_for": "2026-12-18T12:35:00+05:30",
  "sonap_post_id": null,
  "youtube_scheduled_for": null,
- "sonap_error": "not tried: Sonap GitHub token still expired (see 14-17 Dec)",
- "finished_copy": "not copied: PC not reachable from this cloud session"
+ "sonap_error": "18 Dec 11:40: import_media github_path = GitHub Bad credentials; media_url (8.5 MB, drive and auto) = Bad Request. YouTube Short not scheduled.",
+ "finished_copy": "not copied: PC not reachable from this cloud session",
+ "youtube_title": "ඕනේ නම් මට වෙඩි තියපන් | Hijack EP6 Sinhala #Shorts"
 }
