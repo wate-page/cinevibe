@@ -161,3 +161,8 @@ rewrite `schedule.json` slots (different times per day are fine), and log the su
   _work still holds ~2.5 GB of old scratch copies (hj3/p1.tar, p2.tar, hj/shots.tar, e01dub/*, r_*.mkv, hj2/*.mp4, e02raw/*); truncating them by committing empty files
   over them was blocked by auto mode. Owner: free space on C: (e.g. delete Documents\cinevibe\_work's old .mkv/.mp4/.tar files) and restart the Claude desktop app.
   Next run: still start Jackal E01.
+
+## Notes (20 Dec 2026)
+- PC still unreachable (shell wedged 18 Dec, then the device bridge dropped). The owner asked live for today's 4 Hijack reels: made in the cloud like the 18 Dec Sam reel,
+  as vertical re-frames of already-voiced part sections (fg crop 1000x640 at 140,72 of the 720p part, blurred bg, yellow hook, "හයිජැක් N - සම්පූර්ණ කතාව / CineVibe පිටුවේ" at the bottom).
+  Section times: silencedetect d=0.88 midpoints on the part (check captions against script.json lines; E05 Part 2 is off by one section). Avoid E05 Anna blood-shirt shots.
